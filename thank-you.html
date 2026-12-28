@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Thank You | Krisala Grand Deco Wakad</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 112 68'%3E%3Crect width='112' height='68' rx='16' fill='%23121211'/%3E%3Cpath d='M72 8 H84 C98 8 106 18 106 34 C106 50 98 60 84 60 H72 L56 49 H82 C90 49 93 43 93 34 C93 25 90 19 82 19 H56 L72 8 Z' fill='%23C5A059'/%3E%3Cpath d='M72 8 H50 L6 34 L50 60 H72 L56 49 L26 34 L56 19 L72 8 Z' fill='%23FAF8F4'/%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brandGold: '#C5A059',
+            brandGoldDark: '#9D7B38',
+            brandIvory: '#FAF8F4',
+            brandCream: '#F4EFE6',
+            brandDark: '#121211',
+            brandCharcoal: '#242320',
+            brandMuted: '#68645E'
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    body { background-color: #FAF8F4; color: #121211; font-family: 'Plus Jakarta Sans', sans-serif; }
+    .border-lux { border-color: rgba(197, 160, 89, 0.28); }
+    .pill-gold {
+      background: linear-gradient(135deg, #CFA960 0%, #B89047 100%);
+      color: #121211;
+      transition: all 0.3s ease;
+    }
+    .pill-gold:hover {
+      background: linear-gradient(135deg, #DFBC76 0%, #C59D52 100%);
+      transform: translateY(-1px);
+      box-shadow: 0 12px 28px -6px rgba(197, 160, 89, 0.45);
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+  <!-- Header -->
+  <header class="bg-brandIvory border-b border-lux">
+    <div class="max-w-[1100px] mx-auto px-5 sm:px-8 h-16 sm:h-20 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-3 shrink-0">
+        <svg class="w-10 h-6 shrink-0" viewBox="0 0 112 68" fill="none">
+          <path d="M72 8 H84 C98 8 106 18 106 34 C106 50 98 60 84 60 H72 L56 49 H82 C90 49 93 43 93 34 C93 25 90 19 82 19 H56 L72 8 Z" fill="#C5A059"/>
+          <path d="M72 8 H50 L6 34 L50 60 H72 L56 49 L26 34 L56 19 L72 8 Z" fill="#121211"/>
+        </svg>
+        <div class="leading-tight">
+          <span class="block text-[10px] font-bold tracking-[0.26em] uppercase text-brandGoldDark">KRISALA</span>
+          <span class="block font-serif text-base sm:text-lg font-bold tracking-[0.04em] text-brandDark">GRAND DECO WAKAD</span>
+        </div>
+      </a>
+      <a href="index.html" class="text-xs font-bold uppercase tracking-[0.16em] text-brandGoldDark hover:text-brandDark transition-colors">
+        Home
+      </a>
+    </div>
+  </header>
+
+  <!-- Main Confirmation Card -->
+  <main class="flex-1 flex items-center justify-center px-5 py-12 sm:py-20">
+    <div class="max-w-lg w-full bg-white rounded-3xl border-t-4 border-brandGold border-x border-b border-lux shadow-lg p-7 sm:p-10 text-center space-y-5">
+      <div class="w-16 h-16 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-700 flex items-center justify-center mx-auto">
+        <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+        </svg>
+      </div>
+
+      <div>
+        <span class="text-[10px] font-bold uppercase tracking-[0.24em] text-brandGoldDark">Enquiry Received</span>
+        <h1 id="thankYouHeading" class="font-serif text-3xl sm:text-5xl font-bold text-brandDark mt-1">
+          Thank You!
+        </h1>
+        <p class="text-sm text-brandMuted mt-2 leading-relaxed">
+          Your interest in <strong class="text-brandDark">Krisala Grand Deco Wakad</strong> has been registered. Our senior luxury property advisor will contact you shortly with the brochure, floor plans, and exclusive pricing.
+        </p>
+      </div>
+
+      <!-- Dynamic Enquiry Summary (populated if URL params exist) -->
+      <div id="summaryBox" class="hidden text-left bg-brandCream rounded-2xl border border-lux p-4 text-xs space-y-1.5 text-brandCharcoal"></div>
+
+      <div class="pt-2 space-y-3">
+        <a id="waConfirmBtn" href="https://wa.me/918888825174" target="_blank" rel="noopener noreferrer" class="w-full py-3.5 rounded-full bg-[#121211] hover:bg-black text-white text-[11px] font-extrabold uppercase tracking-[0.16em] flex items-center justify-center gap-2 shadow-md transition-colors">
+          <svg class="w-4 h-4 fill-[#25D366]" viewBox="0 0 24 24">
+            <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+          </svg>
+          Connect on WhatsApp Now
+        </a>
+
+        <div class="grid grid-cols-2 gap-3">
+          <a href="tel:+918888825174" class="pill-gold py-3 rounded-full text-[11px] font-extrabold uppercase tracking-[0.14em] flex items-center justify-center gap-1.5">
+            📞 Call Us
+          </a>
+          <a href="index.html" class="py-3 rounded-full bg-brandCream border border-lux hover:bg-brandIvory text-brandDark text-[11px] font-extrabold uppercase tracking-[0.14em] flex items-center justify-center transition-colors">
+            ← Back to Home
+          </a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-brandIvory border-t border-lux py-6 px-5 text-center text-xs text-brandMuted">
+    © 2026 Krisala Grand Deco Wakad | <a href="privacy-policy.html" class="underline text-brandGoldDark hover:text-brandDark">Privacy Policy &amp; Terms</a>
+  </footer>
+
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    const name = params.get('name');
+    const phone = params.get('phone');
+    const config = params.get('config');
+    const view = params.get('view');
+    const req = params.get('req') || 'Enquiry';
+
+    if (name) {
+      document.getElementById('thankYouHeading').textContent = `Thank You, ${name}!`;
+    }
+
+    if (name || phone || config || view) {
+      const box = document.getElementById('summaryBox');
+      box.classList.remove('hidden');
+      box.innerHTML = [
+        `<div class="text-[10px] font-bold uppercase tracking-widest text-brandGoldDark pb-1 border-b border-lux">Enquiry Summary</div>`,
+        req ? `<div><strong>Request:</strong> ${req}</div>` : '',
+        name ? `<div><strong>Name:</strong> ${name}</div>` : '',
+        phone ? `<div><strong>Mobile:</strong> +91 ${phone}</div>` : '',
+        config ? `<div><strong>Configuration:</strong> ${config}</div>` : '',
+        view ? `<div><strong>Preferred View:</strong> ${view}</div>` : ''
+      ].join('');
+
+      const waMsg = [
+        `*NEW ENQUIRY — KRISALA GRAND DECO WAKAD*`,
+        `• Request: ${req}`,
+        name ? `• Name: ${name}` : '',
+        phone ? `• Mobile: +91 ${phone}` : '',
+        config ? `• Configuration: ${config}` : '',
+        view ? `• Tower View: ${view}` : '',
+        `• Possession: 2032`
+      ].filter(Boolean).join('\n');
+
+      document.getElementById('waConfirmBtn').href = `https://wa.me/918888825174?text=${encodeURIComponent(waMsg)}`;
+    }
+  </script>
+</body>
+</html>
