@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Krisala Grand Deco Wakad | Luxury 3 & 4 BHK Art Deco Residences in Wakad, Pune</title>
-  <meta name="description" content="Krisala Grand Deco Wakad — 4.5-acre Art Deco riverfront estate by Padma Bhushan Ar. Hafeez Contractor. 3 soaring ~160m towers, 3 & 4 BHK residences starting ₹2.10 Cr.* Onwards, possession 2032." />
+  <meta name="description" content="Krisala Grand Deco Wakad — 4.5-acre Art Deco Grand Deco estate by Padma Bhushan Ar. Hafeez Contractor. 3 soaring ~160m towers, 3 & 4 BHK residences starting ₹2.10 Cr.* Onwards, possession 2032." />
 
   <!-- Browser Tab Favicon Symbol (Krisala Monogram Emblem) -->
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 112 68'%3E%3Crect width='112' height='68' rx='16' fill='%23121211'/%3E%3Cpath d='M72 8 H84 C98 8 106 18 106 34 C106 50 98 60 84 60 H72 L56 49 H82 C90 49 93 43 93 34 C93 25 90 19 82 19 H56 L72 8 Z' fill='%23C5A059'/%3E%3Cpath d='M72 8 H50 L6 34 L50 60 H72 L56 49 L26 34 L56 19 L72 8 Z' fill='%23FAF8F4'/%3E%3C/svg%3E" />
@@ -48,7 +48,6 @@
       overflow-x: hidden;
     }
 
-    /* Warm Champagne-Gold Pill & Button Styling */
     .pill-gold {
       background: linear-gradient(135deg, #CFA960 0%, #B89047 100%);
       color: #121211;
@@ -67,7 +66,6 @@
       border: 1px solid rgba(255, 255, 255, 0.35);
     }
 
-    /* Subtle Moody Tint on Mobile Hero + Soft Atmospheric Veil on Desktop */
     .hero-soft-veil {
       background: linear-gradient(180deg, rgba(10, 10, 9, 0.22) 0%, rgba(10, 10, 9, 0.16) 55%, rgba(10, 10, 9, 0.32) 100%);
     }
@@ -79,7 +77,6 @@
       }
     }
 
-    /* Staggered Card Entrance in Mobile Hero */
     @keyframes fadeSlideUpCard {
       0% { opacity: 0; transform: translateY(14px); }
       100% { opacity: 1; transform: translateY(0); }
@@ -92,7 +89,6 @@
       border-color: rgba(197, 160, 89, 0.28);
     }
 
-    /* Top Header Transition on Scroll */
     #mainHeader {
       transition: background-color 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease, color 0.35s ease;
     }
@@ -104,21 +100,12 @@
         border-bottom: 1px solid rgba(197, 160, 89, 0.3);
         color: #121211;
       }
-      #mainHeader.header-scrolled .header-brand-krisala {
-        color: #9D7B38;
-      }
-      #mainHeader.header-scrolled .header-brand-sub {
-        color: #121211;
-      }
-      #mainHeader.header-scrolled .header-nav-links {
-        color: #242320;
-      }
-      #mainHeader.header-scrolled .logo-chevron {
-        fill: #121211;
-      }
+      #mainHeader.header-scrolled .header-brand-krisala { color: #9D7B38; }
+      #mainHeader.header-scrolled .header-brand-sub { color: #121211; }
+      #mainHeader.header-scrolled .header-nav-links { color: #242320; }
+      #mainHeader.header-scrolled .logo-chevron { fill: #121211; }
     }
 
-    /* Nav Active Link Indicator */
     .nav-item {
       position: relative;
       transition: color 0.25s ease;
@@ -135,36 +122,23 @@
       transition: transform 0.25s ease;
     }
     .nav-item:hover,
-    .nav-item.active-nav {
-      color: #C5A059;
-    }
+    .nav-item.active-nav { color: #C5A059; }
     #mainHeader.header-scrolled .nav-item:hover,
-    #mainHeader.header-scrolled .nav-item.active-nav {
-      color: #9D7B38;
-    }
-    .nav-item.active-nav::after {
-      transform: scaleX(1);
-    }
+    #mainHeader.header-scrolled .nav-item.active-nav { color: #9D7B38; }
+    .nav-item.active-nav::after { transform: scaleX(1); }
 
-    /* Hero Slow Ken Burns Animation */
     @keyframes heroZoom {
       0% { transform: scale(1); }
       100% { transform: scale(1.06); }
     }
-    .hero-bg-zoom {
-      animation: heroZoom 18s ease-out infinite alternate;
-    }
+    .hero-bg-zoom { animation: heroZoom 18s ease-out infinite alternate; }
 
-    /* Bi-directional Scroll Reveal Animations */
     .reveal-up {
       opacity: 0;
       transform: translateY(24px);
       transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1), transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
     }
-    .reveal-up.is-visible {
-      opacity: 1;
-      transform: translateY(0);
-    }
+    .reveal-up.is-visible { opacity: 1; transform: translateY(0); }
 
     .reveal-from-left {
       opacity: 0;
@@ -174,10 +148,7 @@
     @media (min-width: 768px) {
       .reveal-from-left { transform: translateX(-38px); }
     }
-    .reveal-from-left.is-visible {
-      opacity: 1;
-      transform: translateX(0);
-    }
+    .reveal-from-left.is-visible { opacity: 1; transform: translateX(0); }
 
     .reveal-from-right {
       opacity: 0;
@@ -187,12 +158,8 @@
     @media (min-width: 768px) {
       .reveal-from-right { transform: translateX(38px); }
     }
-    .reveal-from-right.is-visible {
-      opacity: 1;
-      transform: translateX(0);
-    }
+    .reveal-from-right.is-visible { opacity: 1; transform: translateX(0); }
 
-    /* Vertical Right Edge Tabs */
     .vertical-tab-text {
       writing-mode: vertical-rl;
       transform: rotate(180deg);
@@ -206,7 +173,6 @@
       pointer-events: none;
     }
 
-    /* Floating Bottom-Center Pill Sticky Dock (Both Mobile & Desktop) */
     @keyframes goldGlowPulse {
       0%, 100% {
         box-shadow: 0 0 16px rgba(207, 169, 96, 0.32), 0 4px 12px rgba(0, 0, 0, 0.35);
@@ -233,20 +199,14 @@
       color: #161411;
       animation: goldGlowPulse 3s ease-in-out infinite;
     }
-    .lodha-book-pill:active {
-      transform: scale(0.97);
-    }
+    .lodha-book-pill:active { transform: scale(0.97); }
   </style>
 </head>
 <body class="antialiased selection:bg-brandGold selection:text-brandDark pb-24 lg:pb-24">
 
-  <!-- ===================================================================== -->
-  <!-- 01. TOP OVERLAY / STICKY HEADER (DESKTOP & MOBILE)                    -->
-  <!-- ===================================================================== -->
+  <!-- 01. TOP OVERLAY / STICKY HEADER -->
   <header id="mainHeader" class="fixed top-0 inset-x-0 z-50 bg-brandIvory/95 lg:bg-transparent backdrop-blur-md lg:backdrop-blur-none border-b border-lux lg:border-transparent text-brandDark lg:text-white">
     <div class="max-w-[1380px] mx-auto px-4 sm:px-8 lg:px-12 h-16 lg:h-20 flex items-center justify-between gap-4">
-      
-      <!-- Brand Identity -->
       <a href="#hero" class="flex items-center gap-3 shrink-0 group">
         <svg class="w-10 h-6 shrink-0" viewBox="0 0 112 68" fill="none">
           <path d="M72 8 H84 C98 8 106 18 106 34 C106 50 98 60 84 60 H72 L56 49 H82 C90 49 93 43 93 34 C93 25 90 19 82 19 H56 L72 8 Z" fill="#C5A059"/>
@@ -258,7 +218,6 @@
         </div>
       </a>
 
-      <!-- Desktop Center 8-Link Navigation -->
       <nav class="header-nav-links hidden lg:flex items-center gap-6 xl:gap-7 text-[11px] font-bold uppercase tracking-[0.18em]">
         <a href="#overview" data-sec="overview" class="nav-item">OVERVIEW</a>
         <a href="#amenities" data-sec="amenities" class="nav-item">AMENITIES</a>
@@ -270,12 +229,8 @@
         <a href="#contact" data-sec="contact" class="nav-item">CONTACT</a>
       </nav>
 
-      <!-- Desktop Right CALL US Pill -->
       <div class="hidden lg:flex items-center shrink-0">
-        <a
-          href="tel:+918888825174"
-          class="pill-gold px-6 py-3 rounded-full text-[11px] font-extrabold uppercase tracking-[0.16em] inline-flex items-center gap-2 shadow-md"
-        >
+        <a href="tel:+918888825174" class="pill-gold px-6 py-3 rounded-full text-[11px] font-extrabold uppercase tracking-[0.16em] inline-flex items-center gap-2 shadow-md">
           <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24">
             <path d="M6.62 10.79a15.053 15.053 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 011 1V20a1 1 0 01-1 1C10.07 21 3 13.93 3 5a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.46.57 3.58a1 1 0 01-.25 1.01l-2.2 2.2z"/>
           </svg>
@@ -283,12 +238,7 @@
         </a>
       </div>
 
-      <!-- Mobile Rounded Square Hamburger Toggle -->
-      <button
-        id="mobileMenuBtn"
-        aria-label="Open Navigation Menu"
-        class="lg:hidden w-10 h-10 rounded-lg border border-lux bg-white/80 text-brandDark flex items-center justify-center active:scale-95 transition-transform"
-      >
+      <button id="mobileMenuBtn" aria-label="Open Navigation Menu" class="lg:hidden w-10 h-10 rounded-lg border border-lux bg-white/80 text-brandDark flex items-center justify-center active:scale-95 transition-transform">
         <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
           <path stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h16" />
         </svg>
@@ -296,7 +246,7 @@
     </div>
   </header>
 
-  <!-- Mobile Right-Side Slide-Over Drawer -->
+  <!-- Mobile Drawer -->
   <div id="mobileDrawerBackdrop" class="fixed inset-0 z-50 bg-black/50 backdrop-blur-xs opacity-0 pointer-events-none transition-opacity duration-300 lg:hidden"></div>
   <aside id="mobileDrawer" class="fixed top-0 right-0 bottom-0 z-50 w-72 max-w-[82vw] bg-brandIvory border-l border-lux shadow-2xl translate-x-full transition-transform duration-300 flex flex-col justify-between p-6 lg:hidden">
     <div>
@@ -316,6 +266,7 @@
         <a href="#location" data-sec="location" class="drawer-nav-link py-1.5 transition-all">Location</a>
         <a href="#developer" data-sec="developer" class="drawer-nav-link py-1.5 transition-all">Developer</a>
         <a href="#contact" data-sec="contact" class="drawer-nav-link py-1.5 transition-all">Contact</a>
+        <a href="privacy-policy.html" class="py-1.5 text-brandMuted hover:text-brandGoldDark transition-all">Privacy Policy</a>
       </nav>
     </div>
     <div class="pt-4 border-t border-lux space-y-2.5">
@@ -330,19 +281,13 @@
 
   <!-- Desktop Right-Edge Vertical Tabs -->
   <div id="desktopVerticalTabs" class="hidden lg:flex flex-col fixed right-0 top-1/2 -translate-y-1/2 z-40 shadow-2xl rounded-l-xl overflow-hidden border-y border-l border-lux">
-    <button
-      onclick="openEnquiryModal('Enquire Now', 'Register for priority access, floor plans & exclusive launch offers at Krisala Grand Deco Wakad.')"
-      class="pill-gold py-4 px-2.5 flex flex-col items-center justify-center gap-2 cursor-pointer"
-    >
+    <button onclick="openEnquiryModal('Enquire Now', 'Register for priority access, floor plans & exclusive launch offers at Krisala Grand Deco Wakad.')" class="pill-gold py-4 px-2.5 flex flex-col items-center justify-center gap-2 cursor-pointer">
       <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
         <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
       </svg>
       <span class="text-[10px] font-extrabold uppercase tracking-[0.22em] vertical-tab-text">ENQUIRE NOW</span>
     </button>
-    <a
-      href="tel:+918888825174"
-      class="bg-white hover:bg-brandIvory text-brandDark py-4 px-2.5 flex flex-col items-center justify-center gap-2 transition-colors border-t border-lux"
-    >
+    <a href="tel:+918888825174" class="bg-white hover:bg-brandIvory text-brandDark py-4 px-2.5 flex flex-col items-center justify-center gap-2 transition-colors border-t border-lux">
       <svg class="w-3.5 h-3.5 fill-brandGoldDark shrink-0" viewBox="0 0 24 24">
         <path d="M6.62 10.79a15.053 15.053 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 011 1V20a1 1 0 01-1 1C10.07 21 3 13.93 3 5a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.46.57 3.58a1 1 0 01-.25 1.01l-2.2 2.2z"/>
       </svg>
@@ -350,15 +295,10 @@
     </a>
   </div>
 
-  <!-- ===================================================================== -->
-  <!-- 02. FULL-BLEED DESKTOP HERO + STACKED MOBILE HERO SLIDER              -->
-  <!-- ===================================================================== -->
+  <!-- 02. HERO SLIDER -->
   <section id="hero" class="relative pt-16 lg:pt-0">
-    <!-- Hero Image Slider Viewport -->
     <div id="heroSliderViewport" class="relative w-full h-[46vh] sm:h-[54vh] lg:h-screen overflow-hidden bg-brandDark">
-      <!-- Horizontal Sliding Track -->
       <div id="heroSlideTrack" class="flex w-full h-full transition-transform duration-700 ease-out">
-        <!-- Slide 1: Golden Sunset 3-Tower Riverfront Landmark -->
         <div class="w-full h-full shrink-0 relative overflow-hidden">
           <img
             data-local="hero-towers"
@@ -367,7 +307,6 @@
             class="w-full h-full object-cover hero-bg-zoom lg:blur-[0.6px]"
           />
         </div>
-        <!-- Slide 2: Rooftop Infinity Sky Pool & Sunset Lounge -->
         <div class="w-full h-full shrink-0 relative overflow-hidden">
           <img
             data-local="hero-skypool"
@@ -378,43 +317,31 @@
         </div>
       </div>
 
-      <!-- Atmospheric Soft Veil + Desktop Left Contrast Gradient -->
       <div class="hero-soft-veil absolute inset-0 pointer-events-none"></div>
       <div class="hidden lg:block absolute inset-0 bg-gradient-to-r from-black/60 via-black/25 to-transparent pointer-events-none"></div>
 
-      <!-- Slider Left / Right Circular Arrows -->
-      <button
-        onclick="prevHeroSlide()"
-        aria-label="Previous Slide"
-        class="w-10 h-10 lg:w-12 lg:h-12 rounded-full bg-black/35 lg:bg-white/15 hover:bg-black/55 lg:hover:bg-white/30 backdrop-blur-md border border-white/35 text-white flex items-center justify-center absolute left-3 sm:left-6 top-1/2 -translate-y-1/2 z-20 transition-all"
-      >
+      <button onclick="prevHeroSlide()" aria-label="Previous Slide" class="w-10 h-10 lg:w-12 lg:h-12 rounded-full bg-black/35 lg:bg-white/15 hover:bg-black/55 lg:hover:bg-white/30 backdrop-blur-md border border-white/35 text-white flex items-center justify-center absolute left-3 sm:left-6 top-1/2 -translate-y-1/2 z-20 transition-all">
         <svg class="w-4 h-4 lg:w-5 lg:h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
           <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
         </svg>
       </button>
-      <button
-        onclick="nextHeroSlide()"
-        aria-label="Next Slide"
-        class="w-10 h-10 lg:w-12 lg:h-12 rounded-full bg-black/35 lg:bg-white/15 hover:bg-black/55 lg:hover:bg-white/30 backdrop-blur-md border border-white/35 text-white flex items-center justify-center absolute right-3 sm:right-6 lg:right-14 top-1/2 -translate-y-1/2 z-20 transition-all"
-      >
+      <button onclick="nextHeroSlide()" aria-label="Next Slide" class="w-10 h-10 lg:w-12 lg:h-12 rounded-full bg-black/35 lg:bg-white/15 hover:bg-black/55 lg:hover:bg-white/30 backdrop-blur-md border border-white/35 text-white flex items-center justify-center absolute right-3 sm:right-6 lg:right-14 top-1/2 -translate-y-1/2 z-20 transition-all">
         <svg class="w-4 h-4 lg:w-5 lg:h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
           <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
         </svg>
       </button>
 
-      <!-- Mobile Bottom-Center 2-Dot Pagination -->
       <div class="lg:hidden absolute bottom-4 inset-x-0 flex items-center justify-center gap-2 z-20">
         <button onclick="setHeroSlide(0)" aria-label="Slide 1" class="hero-dot w-2.5 h-2.5 rounded-full bg-white transition-all"></button>
         <button onclick="setHeroSlide(1)" aria-label="Slide 2" class="hero-dot w-2.5 h-2.5 rounded-full bg-transparent border border-white transition-all"></button>
       </div>
 
-      <!-- Desktop Right-Side Vertical 2-Dot Pagination -->
       <div class="hidden lg:flex flex-col items-center gap-2.5 absolute right-6 bottom-12 z-20">
         <button onclick="setHeroSlide(0)" aria-label="Slide 1" class="hero-dot w-2.5 h-2.5 rounded-full bg-white transition-all"></button>
         <button onclick="setHeroSlide(1)" aria-label="Slide 2" class="hero-dot w-2.5 h-2.5 rounded-full bg-transparent border border-white transition-all"></button>
       </div>
 
-      <!-- Desktop Overlaid Hero Content -->
+      <!-- Desktop Hero Overlay -->
       <div class="hidden lg:flex absolute inset-0 items-center z-10 pointer-events-none">
         <div class="max-w-[1380px] w-full mx-auto px-12 xl:px-20 pt-10">
           <div class="max-w-2xl pointer-events-auto">
@@ -425,9 +352,7 @@
               By Krisala Developers • Luxury 3 &amp; 4 BHK Art Deco residences
             </p>
 
-            <!-- Floating Glass & Gold Pills Grid -->
             <div class="mt-7 grid grid-cols-2 gap-3.5 max-w-[500px]">
-              <!-- Location Glass Pill -->
               <div class="pill-glass rounded-2xl px-4 py-3.5 flex items-center gap-3 text-white">
                 <span class="w-8 h-8 rounded-full bg-white/15 flex items-center justify-center shrink-0">
                   <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
@@ -440,7 +365,6 @@
                 </div>
               </div>
 
-              <!-- Starting Price Gold Pill -->
               <div class="pill-gold rounded-2xl px-4 py-3.5 flex items-center gap-3 shadow-lg">
                 <span class="w-8 h-8 rounded-full bg-black/10 flex items-center justify-center shrink-0">
                   <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
@@ -453,7 +377,6 @@
                 </div>
               </div>
 
-              <!-- Landmark Scale Glass Pill -->
               <div class="pill-glass rounded-2xl px-4 py-3.5 flex items-center gap-3 text-white">
                 <span class="w-8 h-8 rounded-full bg-white/15 flex items-center justify-center shrink-0">
                   <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
@@ -467,22 +390,15 @@
               </div>
             </div>
 
-            <!-- Hero Bottom CTAs: Black WHATSAPP US + Gold CALL NOW -->
             <div class="mt-6 flex items-center gap-3.5">
-              <button
-                onclick="openDirectWhatsApp('Hi Krisala Team, I am interested in Krisala Grand Deco Wakad (3 & 4 BHK Art Deco Residences starting ₹2.10 Cr.*). Please share Brochure & Cost Sheet.')"
-                class="px-7 py-3.5 rounded-full bg-[#121211] hover:bg-black text-white text-[11px] font-extrabold uppercase tracking-[0.16em] inline-flex items-center gap-2.5 shadow-xl transition-transform hover:-translate-y-0.5"
-              >
+              <button onclick="openDirectWhatsApp('Hi Krisala Team, I am interested in Krisala Grand Deco Wakad (3 & 4 BHK Art Deco Residences starting ₹2.10 Cr.*). Please share Brochure & Cost Sheet.')" class="px-7 py-3.5 rounded-full bg-[#121211] hover:bg-black text-white text-[11px] font-extrabold uppercase tracking-[0.16em] inline-flex items-center gap-2.5 shadow-xl transition-transform hover:-translate-y-0.5">
                 <svg class="w-4 h-4 fill-[#25D366]" viewBox="0 0 24 24">
                   <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
                 </svg>
                 WHATSAPP US
               </button>
 
-              <a
-                href="tel:+918888825174"
-                class="pill-gold px-7 py-3.5 rounded-full text-[11px] font-extrabold uppercase tracking-[0.16em] inline-flex items-center gap-2 shadow-xl"
-              >
+              <a href="tel:+918888825174" class="pill-gold px-7 py-3.5 rounded-full text-[11px] font-extrabold uppercase tracking-[0.16em] inline-flex items-center gap-2 shadow-xl">
                 <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24">
                   <path d="M6.62 10.79a15.053 15.053 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 011 1V20a1 1 0 01-1 1C10.07 21 3 13.93 3 5a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.46.57 3.58a1 1 0 01-.25 1.01l-2.2 2.2z"/>
                 </svg>
@@ -494,7 +410,7 @@
       </div>
     </div>
 
-    <!-- Mobile Stacked Hero Content Below Image -->
+    <!-- Mobile Stacked Hero Content -->
     <div class="lg:hidden px-5 pt-6 pb-4 bg-brandIvory">
       <h1 class="font-serif text-[32px] sm:text-4xl font-semibold text-brandDark leading-[1.12]">
         Krisala Grand Deco Wakad
@@ -504,7 +420,6 @@
       </p>
 
       <div class="mt-5 space-y-3">
-        <!-- Location White Card -->
         <div class="hero-card-animate-1 bg-white rounded-2xl px-4 py-3.5 border border-lux shadow-xs flex items-center gap-3.5">
           <span class="w-8 h-8 rounded-full bg-brandCream text-brandGoldDark flex items-center justify-center shrink-0">
             <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
@@ -517,7 +432,6 @@
           </div>
         </div>
 
-        <!-- Starting Price Gold Card -->
         <div class="hero-card-animate-2 pill-gold rounded-2xl px-4 py-3.5 shadow-sm flex items-center gap-3.5">
           <span class="w-8 h-8 rounded-full bg-black/10 text-brandDark flex items-center justify-center shrink-0">
             <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
@@ -530,7 +444,6 @@
           </div>
         </div>
 
-        <!-- Landmark Scale White Card -->
         <div class="hero-card-animate-3 bg-white rounded-2xl px-4 py-3.5 border border-lux shadow-xs flex items-center gap-3.5">
           <span class="w-8 h-8 rounded-full bg-brandCream text-brandGoldDark flex items-center justify-center shrink-0">
             <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
@@ -544,22 +457,15 @@
         </div>
       </div>
 
-      <!-- Mobile Hero Full-Width Pill Buttons -->
       <div class="mt-5 space-y-2.5">
-        <button
-          onclick="openDirectWhatsApp('Hi Krisala Team, I am interested in Krisala Grand Deco Wakad (3 & 4 BHK Art Deco Residences starting ₹2.10 Cr.*). Please share Brochure & Cost Sheet.')"
-          class="w-full py-3.5 rounded-full bg-[#121211] text-white text-[11px] font-extrabold uppercase tracking-[0.16em] flex items-center justify-center gap-2 shadow-md"
-        >
+        <button onclick="openDirectWhatsApp('Hi Krisala Team, I am interested in Krisala Grand Deco Wakad (3 & 4 BHK Art Deco Residences starting ₹2.10 Cr.*). Please share Brochure & Cost Sheet.')" class="w-full py-3.5 rounded-full bg-[#121211] text-white text-[11px] font-extrabold uppercase tracking-[0.16em] flex items-center justify-center gap-2 shadow-md">
           <svg class="w-4 h-4 fill-[#25D366]" viewBox="0 0 24 24">
             <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
           </svg>
           WHATSAPP US
         </button>
 
-        <a
-          href="tel:+918888825174"
-          class="w-full pill-gold py-3.5 rounded-full text-[11px] font-extrabold uppercase tracking-[0.16em] flex items-center justify-center gap-2 shadow-md"
-        >
+        <a href="tel:+918888825174" class="w-full pill-gold py-3.5 rounded-full text-[11px] font-extrabold uppercase tracking-[0.16em] flex items-center justify-center gap-2 shadow-md">
           <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24">
             <path d="M6.62 10.79a15.053 15.053 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 011 1V20a1 1 0 01-1 1C10.07 21 3 13.93 3 5a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.46.57 3.58a1 1 0 01-.25 1.01l-2.2 2.2z"/>
           </svg>
@@ -569,74 +475,39 @@
     </div>
   </section>
 
-  <!-- ===================================================================== -->
-  <!-- 03. OVERVIEW: COLLAGE + ABOUT + 6-STAT GRID (MOBILE & DESKTOP MATCH)  -->
-  <!-- ===================================================================== -->
+  <!-- 03. OVERVIEW -->
   <section id="overview" class="py-12 sm:py-16 lg:py-24 px-5 sm:px-10 lg:px-16 bg-brandIvory">
     <div class="max-w-[1260px] mx-auto grid lg:grid-cols-12 gap-10 lg:gap-14 items-center">
-      
-      <!-- Left on Desktop: 2 Tall Side-by-Side Rounded-Arch Frames -->
       <div class="hidden lg:grid lg:col-span-5 grid-cols-2 gap-4 reveal-from-left">
         <div class="relative rounded-t-[44px] rounded-b-2xl overflow-hidden h-[460px] shadow-lg border border-lux group">
-          <img
-            data-local="artdeco-crown"
-            data-alt-local="hero-towers"
-            data-fallback="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=900&q=85"
-            alt="Krisala Riverside Wakad — Golden Art Deco 3-Tower Riverfront Landmark"
-            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
-          />
+          <img data-local="artdeco-crown" data-alt-local="hero-towers" data-fallback="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=900&q=85" alt="Krisala Grand Deco Wakad — Golden Art Deco 3-Tower Landmark" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
           <div class="absolute inset-0 bg-gradient-to-t from-black/45 via-transparent to-transparent"></div>
         </div>
-
         <div class="relative rounded-t-[44px] rounded-b-2xl overflow-hidden h-[460px] shadow-lg border border-lux group mt-6">
-          <img
-            data-local="river-promenade"
-            data-fallback="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=900&q=85"
-            alt="Krisala Riverside Wakad — Sunset Riverfront Promenade & 2-Acre Park"
-            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
-          />
+          <img data-local="river-promenade" data-fallback="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=900&q=85" alt="Krisala Grand Deco Wakad — Sunset Promenade & 2-Acre Park" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
           <div class="absolute inset-0 bg-gradient-to-t from-black/45 via-transparent to-transparent"></div>
         </div>
       </div>
 
-      <!-- Mobile-Only 3-Card Photo Collage -->
       <div class="lg:hidden order-1 reveal-from-right">
         <div class="space-y-3 sm:space-y-4">
-          <!-- Top Wide Rounded Card: SKY POOL & RIVER PARK -->
           <div class="relative rounded-2xl overflow-hidden h-56 sm:h-64 shadow-md border border-lux group">
-            <img
-              data-local="river-promenade"
-              data-fallback="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1000&q=85"
-              alt="Rooftop Sky Pool & 2-Acre Riverfront Park"
-              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
-            />
+            <img data-local="river-promenade" data-fallback="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1000&q=85" alt="Rooftop Sky Pool & 2-Acre Park" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
             <div class="absolute inset-0 bg-gradient-to-t from-black/65 via-black/10 to-transparent flex items-end p-4">
-              <span class="text-[11px] font-bold uppercase tracking-[0.2em] text-white">SKY POOL &amp; RIVER PARK</span>
+              <span class="text-[11px] font-bold uppercase tracking-[0.2em] text-white">SKY POOL &amp; GRAND DECO PARK</span>
             </div>
           </div>
 
-          <!-- Bottom 2 Side-by-Side Square Rounded Cards: BIG PRIVATE DECKS & ART DECO FACADE -->
           <div class="grid grid-cols-2 gap-3 sm:gap-4">
             <div class="relative rounded-2xl overflow-hidden h-40 sm:h-48 shadow-md border border-lux group">
-              <img
-                data-local="private-deck"
-                data-fallback="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&q=85"
-                alt="Big Private Sunset River-Facing Decks"
-                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
-              />
+              <img data-local="private-deck" data-fallback="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&q=85" alt="Big Private Sunset Decks" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
               <div class="absolute inset-0 bg-gradient-to-t from-black/65 via-black/10 to-transparent flex items-end p-3.5">
                 <span class="text-[10px] font-bold uppercase tracking-[0.16em] text-white">BIG PRIVATE DECKS</span>
               </div>
             </div>
 
             <div class="relative rounded-2xl overflow-hidden h-40 sm:h-48 shadow-md border border-lux group">
-              <img
-                data-local="artdeco-crown"
-                data-alt-local="hero-towers"
-                data-fallback="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=800&q=85"
-                alt="3 Art Deco Towers Joined at the Top"
-                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
-              />
+              <img data-local="artdeco-crown" data-alt-local="hero-towers" data-fallback="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=800&q=85" alt="3 Art Deco Towers Joined at the Top" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
               <div class="absolute inset-0 bg-gradient-to-t from-black/65 via-black/10 to-transparent flex items-end p-3.5">
                 <span class="text-[10px] font-bold uppercase tracking-[0.16em] text-white">ART DECO FACADE</span>
               </div>
@@ -645,7 +516,6 @@
         </div>
       </div>
 
-      <!-- Right on Desktop: Editorial About Block + 6-Metric Grid + Contact Pill -->
       <div class="lg:col-span-7 order-2 reveal-up">
         <div class="flex items-center gap-3">
           <span class="w-7 h-[1.5px] bg-brandGoldDark"></span>
@@ -662,14 +532,13 @@
         </h2>
 
         <p class="mt-4 text-[13.5px] sm:text-[15px] text-brandMuted leading-[1.75]">
-          <strong class="text-brandDark font-semibold">Krisala Grand Deco Wakad</strong> is an iconic Art Deco riverfront landmark designed by <strong class="text-brandDark font-semibold">Padma Bhushan Ar. Hafeez Contractor</strong>. Spread across an expansive <strong class="text-brandDark font-semibold">4.5-acre estate</strong>, the development features <strong class="text-brandDark font-semibold">three soaring ~160m towers</strong> offering tranquil river-facing or panoramic city-facing residences. The project presents grand <strong class="text-brandDark font-semibold">3 &amp; 4 BHK residences</strong> complete with expansive private decks.
+          <strong class="text-brandDark font-semibold">Krisala Grand Deco Wakad</strong> is an iconic Art Deco landmark designed by <strong class="text-brandDark font-semibold">Padma Bhushan Ar. Hafeez Contractor</strong>. Spread across an expansive <strong class="text-brandDark font-semibold">4.5-acre estate</strong>, the development features <strong class="text-brandDark font-semibold">three soaring ~160m towers</strong> offering tranquil river-facing or panoramic city-facing residences. The project presents grand <strong class="text-brandDark font-semibold">3 &amp; 4 BHK residences</strong> complete with expansive private decks.
         </p>
 
         <p class="mt-3.5 text-[13.5px] sm:text-[15px] text-brandMuted leading-[1.75]">
-          Anchored by an exclusive <strong class="text-brandDark font-semibold">2-acre lush green park</strong> along the river and an approx. <strong class="text-brandDark font-semibold">30,000 sq. ft. sky-level clubhouse</strong>, everyday life is elevated through dedicated tower parking with direct lift access (no MLCP) and <strong class="text-brandDark font-semibold">24/7 hospitality-led concierge services</strong>, with possession scheduled for <strong class="text-brandDark font-semibold">2032</strong>.
+          Anchored by an exclusive <strong class="text-brandDark font-semibold">2-acre lush green park</strong> and an approx. <strong class="text-brandDark font-semibold">30,000 sq. ft. sky-level clubhouse</strong>, everyday life is elevated through dedicated tower parking with direct lift access (no MLCP) and <strong class="text-brandDark font-semibold">24/7 hospitality-led concierge services</strong>, with possession scheduled for <strong class="text-brandDark font-semibold">2032</strong>.
         </p>
 
-        <!-- 3x2 Stat Grid -->
         <div class="mt-7 pt-6 border-t border-lux grid grid-cols-3 gap-x-4 gap-y-5">
           <div>
             <strong class="block font-serif text-2xl sm:text-3xl font-bold text-brandGoldDark leading-none">4.5</strong>
@@ -689,7 +558,7 @@
           </div>
           <div>
             <strong class="block font-serif text-2xl sm:text-3xl font-bold text-brandGoldDark leading-none">2 Acre</strong>
-            <span class="block text-[10px] sm:text-xs font-medium text-brandMuted mt-1">Riverfront Park</span>
+            <span class="block text-[10px] sm:text-xs font-medium text-brandMuted mt-1">Lush Green Park</span>
           </div>
           <div>
             <strong class="block font-serif text-2xl sm:text-3xl font-bold text-brandGoldDark leading-none">2032</strong>
@@ -697,88 +566,76 @@
           </div>
         </div>
 
-        <!-- Contact Us Pill CTA -->
         <div class="mt-7 flex flex-wrap items-center gap-3">
-          <button
-            onclick="openEnquiryModal('Contact Us', 'Connect with our senior luxury advisor for Krisala Riverfront Wakad brochure, floor plans & pricing.')"
-            class="pill-gold px-8 py-3.5 rounded-full text-[11px] font-bold uppercase tracking-[0.16em] shadow-md"
-          >
+          <button onclick="openEnquiryModal('Contact Us', 'Connect with our senior luxury advisor for Krisala Grand Deco Wakad brochure, floor plans & pricing.')" class="pill-gold px-8 py-3.5 rounded-full text-[11px] font-bold uppercase tracking-[0.16em] shadow-md">
             CONTACT US
           </button>
-          <button
-            onclick="openEnquiryModal('Download E-Brochure', 'Receive the official Krisala Riverfront Wakad brochure & architectural dossier on WhatsApp.')"
-            class="px-7 py-3.5 rounded-full bg-brandDark text-white hover:bg-brandCharcoal text-[11px] font-bold uppercase tracking-[0.16em] transition-colors"
-          >
+          <button onclick="openEnquiryModal('Download E-Brochure', 'Receive the official Krisala Grand Deco Wakad brochure & architectural dossier on WhatsApp.')" class="px-7 py-3.5 rounded-full bg-brandDark text-white hover:bg-brandCharcoal text-[11px] font-bold uppercase tracking-[0.16em] transition-colors">
             DOWNLOAD BROCHURE
           </button>
         </div>
       </div>
-
     </div>
   </section>
 
-  <!-- ===================================================================== -->
-  <!-- 04. AMENITIES (~30,000 SQ. FT. SKY CLUBHOUSE & 2-ACRE RIVER PARK)      -->
-  <!-- ===================================================================== -->
+  <!-- 04. AMENITIES (Mobile: 1 image top, 2 images below) -->
   <section id="amenities" class="py-14 sm:py-20 px-5 sm:px-10 lg:px-16 bg-brandCream border-y border-lux text-brandDark">
     <div class="max-w-[1260px] mx-auto">
       <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 pb-8 border-b border-lux reveal-up">
         <div>
-          <span class="text-[11px] font-bold uppercase tracking-[0.24em] text-brandGoldDark">Sky &amp; Riverfront Lifestyle</span>
+          <span class="text-[11px] font-bold uppercase tracking-[0.24em] text-brandGoldDark">Sky &amp; Grand Deco Lifestyle</span>
           <h2 class="font-serif text-3xl sm:text-5xl font-semibold text-brandDark mt-2">
-            ~30,000 Sq. Ft. Sky Clubhouse &amp; 2-Acre River Park
+            ~30,000 Sq. Ft. Sky Clubhouse &amp; 2-Acre Park
           </h2>
         </div>
-        <button
-          onclick="openEnquiryModal('Request Amenities Dossier', 'Receive the full list of rooftop sky club & 2-acre riverfront park amenities on WhatsApp.')"
-          class="pill-gold px-6 py-3 rounded-full text-[11px] font-bold uppercase tracking-[0.14em] self-start sm:self-auto"
-        >
+        <button onclick="openEnquiryModal('Request Amenities Dossier', 'Receive the full list of rooftop sky club & 2-acre park amenities on WhatsApp.')" class="pill-gold px-6 py-3 rounded-full text-[11px] font-bold uppercase tracking-[0.14em] self-start sm:self-auto">
           Explore All Amenities
         </button>
       </div>
 
-      <div class="mt-8 grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
-        <div class="group relative rounded-2xl overflow-hidden border border-lux shadow-sm h-60 sm:h-64 reveal-from-left">
+      <!-- Mobile: 1 full-width image + 2 side-by-side below | Desktop: 3 columns -->
+      <div class="mt-8 grid grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-5">
+        <div class="col-span-2 lg:col-span-1 group relative rounded-2xl overflow-hidden border border-lux shadow-sm h-56 sm:h-64 reveal-from-left">
           <img
             data-local="hero-skypool"
             data-fallback="https://images.unsplash.com/photo-1572331165267-854da2b10ccc?auto=format&fit=crop&w=900&q=85"
             alt="Rooftop Sky Pool Joining All Three Towers"
             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
           />
-          <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/15 to-transparent flex items-end p-5">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/15 to-transparent flex items-end p-4 sm:p-5">
             <div>
-              <span class="block text-[10px] font-bold uppercase tracking-widest text-brandGoldLight">~160m Sky Bridge</span>
-              <h3 class="font-serif text-2xl font-semibold text-white">Infinity Sky Pool &amp; Sunset Bar</h3>
+              <span class="block text-[9px] sm:text-[10px] font-bold uppercase tracking-widest text-brandGoldLight">~160m Sky Bridge</span>
+              <h3 class="font-serif text-xl sm:text-2xl font-semibold text-white">Infinity Sky Pool &amp; Sunset Bar</h3>
             </div>
           </div>
         </div>
 
-        <div class="group relative rounded-2xl overflow-hidden border border-lux shadow-sm h-60 sm:h-64 reveal-up">
+        <div class="group relative rounded-2xl overflow-hidden border border-lux shadow-sm h-44 sm:h-64 reveal-up">
           <img
             data-local="river-promenade"
             data-fallback="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=900&q=85"
-            alt="2-Acre Lush Green Riverfront Promenade"
+            alt="2-Acre Lush Green Park"
             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
           />
-          <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/15 to-transparent flex items-end p-5">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/15 to-transparent flex items-end p-3.5 sm:p-5">
             <div>
-              <span class="block text-[10px] font-bold uppercase tracking-widest text-brandGoldLight">Riverside Sanctuary</span>
-              <h3 class="font-serif text-2xl font-semibold text-white">2-Acre Lush Green River Park</h3>
+              <span class="block text-[9px] sm:text-[10px] font-bold uppercase tracking-widest text-brandGoldLight">Grand Deco Sanctuary</span>
+              <h3 class="font-serif text-lg sm:text-2xl font-semibold text-white leading-tight">2-Acre Lush Green Park</h3>
             </div>
           </div>
         </div>
 
-        <div class="group relative rounded-2xl overflow-hidden border border-lux shadow-sm h-60 sm:h-64 reveal-from-right">
+        <div class="group relative rounded-2xl overflow-hidden border border-lux shadow-sm h-44 sm:h-64 reveal-from-right">
           <img
             data-local="concierge-lobby"
             data-fallback="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=85"
             alt="White-Glove Concierge & Art Deco Lobby"
             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
           />
-          <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/15 to-transparent flex items-end p-5">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/15 to-transparent flex items-end p-3.5 sm:p-5">
             <div>
-              <span class="block text-[10px] font-bold uppercase tracking-widest text-brandGoldLight">White-Glove Hospitality</span>
-              <h3 class="font-serif text-2xl font-semibold text-white">24/7 Concierge &amp; Sky Wellness</h3>
+              <span class="block text-[9px] sm:text-[10px] font-bold uppercase tracking-widest text-brandGoldLight">White-Glove Hospitality</span>
+              <h3 class="font-serif text-lg sm:text-2xl font-semibold text-white leading-tight">24/7 Concierge &amp; Wellness</h3>
             </div>
           </div>
         </div>
@@ -786,9 +643,7 @@
     </div>
   </section>
 
-  <!-- ===================================================================== -->
-  <!-- 05. FLOORPLAN (MASTER LAYOUT & 3 / 4 BHK CONFIGURATIONS)              -->
-  <!-- ===================================================================== -->
+  <!-- 05. FLOORPLAN (Mobile: 1 image top, 2 images below) -->
   <section id="floorplan" class="py-14 sm:py-20 px-5 sm:px-10 lg:px-16 bg-brandIvory">
     <div class="max-w-[1260px] mx-auto">
       <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 pb-8 border-b border-lux reveal-up">
@@ -798,17 +653,15 @@
             Site Masterplan &amp; Floor Layouts
           </h2>
         </div>
-        <button
-          onclick="openEnquiryModal('Download CAD Floor Plans', 'Download high-resolution 3 BHK & 4 BHK unit layouts and masterplan PDF on WhatsApp.')"
-          class="pill-gold px-6 py-3 rounded-full text-[11px] font-bold uppercase tracking-[0.14em] self-start sm:self-auto"
-        >
+        <button onclick="openEnquiryModal('Download CAD Floor Plans', 'Download high-resolution 3 BHK & 4 BHK unit layouts and masterplan PDF on WhatsApp.')" class="pill-gold px-6 py-3 rounded-full text-[11px] font-bold uppercase tracking-[0.14em] self-start sm:self-auto">
           Request Full Floor Plan PDF
         </button>
       </div>
 
-      <div class="mt-8 grid lg:grid-cols-3 gap-6">
-        <!-- Masterplan Card -->
-        <div class="bg-white rounded-2xl border border-lux overflow-hidden shadow-xs flex flex-col justify-between reveal-from-left">
+      <!-- Mobile: 1 full-width card + 2 side-by-side below | Desktop: 3 columns -->
+      <div class="mt-8 grid grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-6">
+        <!-- Masterplan Card (Full width on mobile) -->
+        <div class="col-span-2 lg:col-span-1 bg-white rounded-2xl border border-lux overflow-hidden shadow-xs flex flex-col justify-between reveal-from-left">
           <div class="relative h-52 overflow-hidden bg-brandCream">
             <img
               data-local="architect-sketch"
@@ -817,17 +670,14 @@
               class="w-full h-full object-cover opacity-90"
             />
             <div class="absolute inset-0 bg-black/35 backdrop-blur-[2px] flex items-center justify-center p-4">
-              <button
-                onclick="openEnquiryModal('Download Master Layout', 'Receive the 4.5-acre site masterplan showing tower orientations & 2-acre river park.')"
-                class="pill-gold px-5 py-2.5 rounded-full text-[10px] font-bold uppercase tracking-[0.16em] shadow-lg"
-              >
+              <button onclick="openEnquiryModal('Download Master Layout', 'Receive the 4.5-acre site masterplan showing tower orientations & 2-acre park.')" class="pill-gold px-5 py-2.5 rounded-full text-[10px] font-bold uppercase tracking-[0.16em] shadow-lg">
                 Download 4.5-Acre Masterplan
               </button>
             </div>
           </div>
-          <div class="p-5">
+          <div class="p-4 sm:p-5">
             <span class="text-[10px] font-bold uppercase tracking-widest text-brandGoldDark">Site Layout</span>
-            <h3 class="font-serif text-2xl font-semibold text-brandDark mt-1">3 Towers • 2-Acre River Park</h3>
+            <h3 class="font-serif text-xl sm:text-2xl font-semibold text-brandDark mt-1">3 Towers • 2-Acre Park</h3>
             <p class="text-xs text-brandMuted mt-1.5 leading-relaxed">
               Thoughtfully oriented ~160m towers with dedicated direct-lift tower parking (zero MLCP) and unobstructed river or skyline vistas.
             </p>
@@ -836,26 +686,23 @@
 
         <!-- 3 Bed Layout Card -->
         <div class="bg-white rounded-2xl border border-lux overflow-hidden shadow-xs flex flex-col justify-between reveal-up">
-          <div class="relative h-52 overflow-hidden bg-brandCream">
+          <div class="relative h-36 sm:h-52 overflow-hidden bg-brandCream">
             <img
               data-local="marble-salon"
               data-fallback="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=85"
               alt="3 BHK Luxury Residence Marble Salon"
               class="w-full h-full object-cover opacity-90"
             />
-            <div class="absolute inset-0 bg-black/35 backdrop-blur-[2px] flex items-center justify-center p-4">
-              <button
-                onclick="openEnquiryModal('3 Bed Floor Plan', 'Receive the 3 Bed (1,200–1,350 sq. ft.) dimension floor plan on WhatsApp.', '3 Bed Spacious (1,200–1,350 sq. ft. @ ₹2.10 Cr.*)')"
-                class="pill-gold px-5 py-2.5 rounded-full text-[10px] font-bold uppercase tracking-[0.16em] shadow-lg"
-              >
-                View 3 BHK Floor Plan
+            <div class="absolute inset-0 bg-black/35 backdrop-blur-[2px] flex items-center justify-center p-2 sm:p-4">
+              <button onclick="openEnquiryModal('3 Bed Floor Plan', 'Receive the 3 Bed (1,200–1,350 sq. ft.) dimension floor plan on WhatsApp.', '3 Bed Spacious (1,200–1,350 sq. ft. @ ₹2.10 Cr.*)')" class="pill-gold px-3 sm:px-5 py-2 sm:py-2.5 rounded-full text-[9px] sm:text-[10px] font-bold uppercase tracking-[0.1em] sm:tracking-[0.16em] shadow-lg text-center">
+                View 3 BHK Plan
               </button>
             </div>
           </div>
-          <div class="p-5">
-            <span class="text-[10px] font-bold uppercase tracking-widest text-brandGoldDark">1,200 – 1,350 Sq. Ft. Carpet</span>
-            <h3 class="font-serif text-2xl font-semibold text-brandDark mt-1">3 Bed Luxury Residences</h3>
-            <p class="text-xs text-brandMuted mt-1.5 leading-relaxed">
+          <div class="p-3.5 sm:p-5">
+            <span class="text-[9px] sm:text-[10px] font-bold uppercase tracking-widest text-brandGoldDark">1,200 – 1,350 Sq. Ft.</span>
+            <h3 class="font-serif text-lg sm:text-2xl font-semibold text-brandDark mt-1 leading-tight">3 Bed Residences</h3>
+            <p class="hidden sm:block text-xs text-brandMuted mt-1.5 leading-relaxed">
               Expansive living-dining lounge opening onto a full-width private river or city-facing deck, master suite &amp; cross-ventilated bedrooms.
             </p>
           </div>
@@ -863,26 +710,23 @@
 
         <!-- 4 Bed Layout Card -->
         <div class="bg-white rounded-2xl border border-lux overflow-hidden shadow-xs flex flex-col justify-between reveal-from-right">
-          <div class="relative h-52 overflow-hidden bg-brandCream">
+          <div class="relative h-36 sm:h-52 overflow-hidden bg-brandCream">
             <img
               data-local="master-bedroom"
               data-fallback="https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=900&q=85"
               alt="4 BHK Grand Residence Master Suite"
               class="w-full h-full object-cover opacity-90"
             />
-            <div class="absolute inset-0 bg-black/35 backdrop-blur-[2px] flex items-center justify-center p-4">
-              <button
-                onclick="openEnquiryModal('4 Bed Floor Plan', 'Receive the 4 Bed (1,550–1,750 sq. ft.) dimension floor plan on WhatsApp.', '4 Bed Spacious (1,550–1,750 sq. ft. @ ₹2.85 Cr.*)')"
-                class="pill-gold px-5 py-2.5 rounded-full text-[10px] font-bold uppercase tracking-[0.16em] shadow-lg"
-              >
-                View 4 BHK Floor Plan
+            <div class="absolute inset-0 bg-black/35 backdrop-blur-[2px] flex items-center justify-center p-2 sm:p-4">
+              <button onclick="openEnquiryModal('4 Bed Floor Plan', 'Receive the 4 Bed (1,550–1,750 sq. ft.) dimension floor plan on WhatsApp.', '4 Bed Spacious (1,550–1,750 sq. ft. @ ₹2.85 Cr.*)')" class="pill-gold px-3 sm:px-5 py-2 sm:py-2.5 rounded-full text-[9px] sm:text-[10px] font-bold uppercase tracking-[0.1em] sm:tracking-[0.16em] shadow-lg text-center">
+                View 4 BHK Plan
               </button>
             </div>
           </div>
-          <div class="p-5">
-            <span class="text-[10px] font-bold uppercase tracking-widest text-brandGoldDark">1,550 – 1,750 Sq. Ft. Carpet</span>
-            <h3 class="font-serif text-2xl font-semibold text-brandDark mt-1">4 Bed Signature Suites</h3>
-            <p class="text-xs text-brandMuted mt-1.5 leading-relaxed">
+          <div class="p-3.5 sm:p-5">
+            <span class="text-[9px] sm:text-[10px] font-bold uppercase tracking-widest text-brandGoldDark">1,550 – 1,750 Sq. Ft.</span>
+            <h3 class="font-serif text-lg sm:text-2xl font-semibold text-brandDark mt-1 leading-tight">4 Bed Signature</h3>
+            <p class="hidden sm:block text-xs text-brandMuted mt-1.5 leading-relaxed">
               Corner panoramic residences with wrap-around Art Deco viewing decks, grand foyer, family lounge &amp; direct private lift lobby access.
             </p>
           </div>
@@ -891,9 +735,7 @@
     </div>
   </section>
 
-  <!-- ===================================================================== -->
-  <!-- 06. PRICING & CONFIGURATIONS MATRIX                                   -->
-  <!-- ===================================================================== -->
+  <!-- 06. PRICING & CONFIGURATIONS MATRIX -->
   <section id="pricing" class="py-14 sm:py-20 px-5 sm:px-10 lg:px-16 bg-brandCream border-y border-lux">
     <div class="max-w-[1260px] mx-auto">
       <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 pb-8 border-b border-lux reveal-up">
@@ -906,7 +748,6 @@
         <span class="text-xs font-semibold text-brandMuted">Possession Timeline: <strong class="text-brandDark">2032</strong></span>
       </div>
 
-      <!-- Desktop Table -->
       <div class="hidden md:block mt-8 bg-white rounded-2xl border border-lux overflow-hidden shadow-xs reveal-up">
         <table class="w-full text-left border-collapse">
           <thead>
@@ -925,10 +766,7 @@
               <td class="py-5 px-6 text-brandMuted">River-Facing / City Skyline</td>
               <td class="py-5 px-6 font-serif text-2xl font-bold text-brandGoldDark">₹2.10 Cr.* Onwards</td>
               <td class="py-5 px-6 text-right">
-                <button
-                  onclick="openEnquiryModal('3 Bed Cost Sheet', 'Get the complete all-inclusive payment schedule & floor rise sheet for 3 Bed Residences.', '3 Bed Spacious (1,200–1,350 sq. ft. @ ₹2.10 Cr.*)')"
-                  class="pill-gold px-5 py-2.5 rounded-full text-[11px] font-bold uppercase tracking-[0.14em]"
-                >
+                <button onclick="openEnquiryModal('3 Bed Cost Sheet', 'Get the complete all-inclusive payment schedule & floor rise sheet for 3 Bed Residences.', '3 Bed Spacious (1,200–1,350 sq. ft. @ ₹2.10 Cr.*)')" class="pill-gold px-5 py-2.5 rounded-full text-[11px] font-bold uppercase tracking-[0.14em]">
                   Request Cost Sheet
                 </button>
               </td>
@@ -939,10 +777,7 @@
               <td class="py-5 px-6 text-brandMuted">Panoramic River &amp; Park Vista</td>
               <td class="py-5 px-6 font-serif text-2xl font-bold text-brandGoldDark">₹2.85 Cr.* Onwards</td>
               <td class="py-5 px-6 text-right">
-                <button
-                  onclick="openEnquiryModal('4 Bed Cost Sheet', 'Get the complete all-inclusive payment schedule & floor rise sheet for 4 Bed Residences.', '4 Bed Spacious (1,550–1,750 sq. ft. @ ₹2.85 Cr.*)')"
-                  class="pill-gold px-5 py-2.5 rounded-full text-[11px] font-bold uppercase tracking-[0.14em]"
-                >
+                <button onclick="openEnquiryModal('4 Bed Cost Sheet', 'Get the complete all-inclusive payment schedule & floor rise sheet for 4 Bed Residences.', '4 Bed Spacious (1,550–1,750 sq. ft. @ ₹2.85 Cr.*)')" class="pill-gold px-5 py-2.5 rounded-full text-[11px] font-bold uppercase tracking-[0.14em]">
                   Request Cost Sheet
                 </button>
               </td>
@@ -951,7 +786,6 @@
         </table>
       </div>
 
-      <!-- Mobile Pricing Cards -->
       <div class="md:hidden mt-6 space-y-4">
         <div class="bg-white rounded-2xl border border-lux p-5 shadow-xs reveal-up">
           <div class="flex items-start justify-between gap-2">
@@ -966,10 +800,7 @@
               <span class="block text-[10px] uppercase tracking-wider text-brandMuted">Starting Price</span>
               <strong class="font-serif text-2xl font-bold text-brandGoldDark">₹2.10 Cr.*</strong>
             </div>
-            <button
-              onclick="openEnquiryModal('3 Bed Cost Sheet', 'Get the all-inclusive cost sheet for 3 Bed Residences on WhatsApp.', '3 Bed Spacious (1,200–1,350 sq. ft. @ ₹2.10 Cr.*)')"
-              class="pill-gold px-5 py-2.5 rounded-full text-[11px] font-bold uppercase tracking-[0.12em]"
-            >
+            <button onclick="openEnquiryModal('3 Bed Cost Sheet', 'Get the all-inclusive cost sheet for 3 Bed Residences on WhatsApp.', '3 Bed Spacious (1,200–1,350 sq. ft. @ ₹2.10 Cr.*)')" class="pill-gold px-5 py-2.5 rounded-full text-[11px] font-bold uppercase tracking-[0.12em]">
               Cost Sheet
             </button>
           </div>
@@ -981,17 +812,14 @@
               <span class="text-[10px] font-bold uppercase tracking-widest text-brandGoldDark">1,550 – 1,750 Sq. Ft.</span>
               <h3 class="font-serif text-2xl font-bold text-brandDark mt-0.5">4 Bed Signature + Deck</h3>
             </div>
-            <span class="px-2.5 py-1 rounded-full bg-brandCream text-[10px] font-bold text-brandDark">Riverfront</span>
+            <span class="px-2.5 py-1 rounded-full bg-brandCream text-[10px] font-bold text-brandDark">Grand Deco</span>
           </div>
           <div class="mt-3 pt-3 border-t border-lux flex items-center justify-between">
             <div>
               <span class="block text-[10px] uppercase tracking-wider text-brandMuted">Starting Price</span>
               <strong class="font-serif text-2xl font-bold text-brandGoldDark">₹2.85 Cr.*</strong>
             </div>
-            <button
-              onclick="openEnquiryModal('4 Bed Cost Sheet', 'Get the all-inclusive cost sheet for 4 Bed Residences on WhatsApp.', '4 Bed Spacious (1,550–1,750 sq. ft. @ ₹2.85 Cr.*)')"
-              class="pill-gold px-5 py-2.5 rounded-full text-[11px] font-bold uppercase tracking-[0.12em]"
-            >
+            <button onclick="openEnquiryModal('4 Bed Cost Sheet', 'Get the all-inclusive cost sheet for 4 Bed Residences on WhatsApp.', '4 Bed Spacious (1,550–1,750 sq. ft. @ ₹2.85 Cr.*)')" class="pill-gold px-5 py-2.5 rounded-full text-[11px] font-bold uppercase tracking-[0.12em]">
               Cost Sheet
             </button>
           </div>
@@ -1000,9 +828,7 @@
     </div>
   </section>
 
-  <!-- ===================================================================== -->
-  <!-- 07. GALLERY (ARCHITECTURAL & INTERIOR PERSPECTIVES)                   -->
-  <!-- ===================================================================== -->
+  <!-- 07. GALLERY (Mobile: 2 images top, 2 images below) -->
   <section id="gallery" class="py-14 sm:py-20 px-5 sm:px-10 lg:px-16 bg-brandIvory">
     <div class="max-w-[1260px] mx-auto">
       <div class="pb-8 border-b border-lux reveal-up">
@@ -1012,68 +838,65 @@
         </h2>
       </div>
 
-      <div class="mt-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
-        <div class="relative rounded-2xl overflow-hidden h-64 border border-lux shadow-sm group reveal-from-left">
+      <!-- Mobile: 2x2 grid | Desktop: 4 columns -->
+      <div class="mt-8 grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-5">
+        <div class="relative rounded-2xl overflow-hidden h-44 sm:h-64 border border-lux shadow-sm group reveal-from-left">
           <img
             data-local="private-deck"
             data-fallback="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&q=85"
-            alt="Big Private Sunset Riverfront Decks"
+            alt="Big Private Sunset Decks"
             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
           />
-          <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent flex items-end p-4">
-            <span class="text-xs font-semibold text-white">Big Private Sunset Decks</span>
+          <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent flex items-end p-3 sm:p-4">
+            <span class="text-[11px] sm:text-xs font-semibold text-white">Big Private Sunset Decks</span>
           </div>
         </div>
 
-        <div class="relative rounded-2xl overflow-hidden h-64 border border-lux shadow-sm group reveal-from-right">
+        <div class="relative rounded-2xl overflow-hidden h-44 sm:h-64 border border-lux shadow-sm group reveal-from-right">
           <img
             data-local="marble-salon"
             data-fallback="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=800&q=85"
             alt="Italian Marble Salon & Emerald Accents"
             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
           />
-          <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent flex items-end p-4">
-            <span class="text-xs font-semibold text-white">Italian Marble Living Salon</span>
+          <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent flex items-end p-3 sm:p-4">
+            <span class="text-[11px] sm:text-xs font-semibold text-white">Italian Marble Living Salon</span>
           </div>
         </div>
 
-        <div class="relative rounded-2xl overflow-hidden h-64 border border-lux shadow-sm group reveal-from-left">
+        <div class="relative rounded-2xl overflow-hidden h-44 sm:h-64 border border-lux shadow-sm group reveal-from-left">
           <img
             data-local="sky-clubhouse"
             data-fallback="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=85"
             alt="Double-Height Art Deco Sky Clubhouse"
             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
           />
-          <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent flex items-end p-4">
-            <span class="text-xs font-semibold text-white">~30,000 Sq. Ft. Sky Clubhouse</span>
+          <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent flex items-end p-3 sm:p-4">
+            <span class="text-[11px] sm:text-xs font-semibold text-white">~30,000 Sq. Ft. Sky Clubhouse</span>
           </div>
         </div>
 
-        <div class="relative rounded-2xl overflow-hidden h-64 border border-lux shadow-sm group reveal-from-right">
+        <div class="relative rounded-2xl overflow-hidden h-44 sm:h-64 border border-lux shadow-sm group reveal-from-right">
           <img
             data-local="sky-gym"
             data-fallback="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=800&q=85"
-            alt="Panoramic Riverfront Wellness & Fitness"
+            alt="Panoramic Wellness & Fitness"
             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
           />
-          <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent flex items-end p-4">
-            <span class="text-xs font-semibold text-white">Sky Wellness &amp; Fitness Studio</span>
+          <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent flex items-end p-3 sm:p-4">
+            <span class="text-[11px] sm:text-xs font-semibold text-white">Sky Wellness &amp; Fitness Studio</span>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ===================================================================== -->
-  <!-- 08. LOCATION, DEVELOPER & BOOK SITE VISIT FORM                        -->
-  <!-- ===================================================================== -->
+  <!-- 08. LOCATION, DEVELOPER & BOOK SITE VISIT FORM -->
   <section id="location" class="py-14 sm:py-20 px-5 sm:px-10 lg:px-16 bg-brandCream border-t border-lux">
     <div class="max-w-[1260px] mx-auto grid lg:grid-cols-12 gap-10 items-start">
-      
-      <!-- Left: Wakad Connectivity + Developer Note -->
       <div class="lg:col-span-6 space-y-8 reveal-from-left">
         <div>
-          <span class="text-[11px] font-bold uppercase tracking-[0.24em] text-brandGoldDark">Prime Riverfront Connectivity</span>
+          <span class="text-[11px] font-bold uppercase tracking-[0.24em] text-brandGoldDark">Prime Grand Deco Connectivity</span>
           <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-brandDark mt-2">
             Connected to Every Milestone of West Pune
           </h2>
@@ -1103,12 +926,11 @@
             Krisala Developers × Padma Bhushan Ar. Hafeez Contractor
           </h3>
           <p class="text-xs text-brandMuted mt-2 leading-relaxed">
-            Bringing together Krisala Developers' proven delivery legacy in Pune with the timeless Art Deco architectural mastery of Padma Bhushan Ar. Hafeez Contractor to craft Wakad's most distinguished riverfront residential address.
+            Bringing together Krisala Developers' proven delivery legacy in Pune with the timeless Art Deco architectural mastery of Padma Bhushan Ar. Hafeez Contractor to craft Wakad's most distinguished residential address.
           </p>
         </div>
       </div>
 
-      <!-- Right: Schedule Priority Site Visit Form -->
       <div id="contact" class="lg:col-span-6 bg-white rounded-2xl border-t-4 border-brandGold border-x border-b border-lux p-6 sm:p-8 shadow-sm reveal-from-right">
         <span class="text-[10px] font-bold uppercase tracking-[0.22em] text-brandGoldDark">Private Preview &amp; Sales Lounge</span>
         <h3 class="font-serif text-2xl sm:text-3xl font-bold text-brandDark mt-1">
@@ -1119,22 +941,8 @@
         </p>
 
         <form id="inlineEnquiryForm" class="mt-5 space-y-3.5">
-          <input
-            type="text"
-            name="cName"
-            required
-            placeholder="Full Name *"
-            class="w-full px-4 py-3.5 bg-brandIvory border border-lux rounded-xl text-sm focus:outline-none focus:border-brandGold"
-          />
-          <input
-            type="tel"
-            name="cPhone"
-            required
-            pattern="[0-9]{10}"
-            maxlength="10"
-            placeholder="Mobile / WhatsApp Number (+91) *"
-            class="w-full px-4 py-3.5 bg-brandIvory border border-lux rounded-xl text-sm focus:outline-none focus:border-brandGold"
-          />
+          <input type="text" name="cName" required placeholder="Full Name *" class="w-full px-4 py-3.5 bg-brandIvory border border-lux rounded-xl text-sm focus:outline-none focus:border-brandGold" />
+          <input type="tel" name="cPhone" required pattern="[0-9]{10}" maxlength="10" placeholder="Mobile / WhatsApp Number (+91) *" class="w-full px-4 py-3.5 bg-brandIvory border border-lux rounded-xl text-sm focus:outline-none focus:border-brandGold" />
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
             <select name="cConfig" class="w-full px-4 py-3.5 bg-brandIvory border border-lux rounded-xl text-xs font-semibold focus:outline-none focus:border-brandGold">
               <option value="3 Bed Spacious (1,200–1,350 sq. ft. @ ₹2.10 Cr.*)">3 Bed Spacious (₹2.10 Cr.*)</option>
@@ -1145,21 +953,18 @@
               <option value="City-Facing Tower">City-Facing Residence</option>
             </select>
           </div>
-          <button
-            type="submit"
-            class="w-full pill-gold py-4 rounded-full text-xs font-bold uppercase tracking-[0.16em] shadow-md"
-          >
+          <button type="submit" class="w-full pill-gold py-4 rounded-full text-xs font-bold uppercase tracking-[0.16em] shadow-md">
             Book Site Visit &amp; Get Brochure →
           </button>
-          <div id="inlineSuccessReceipt" class="hidden p-3 bg-emerald-50 border border-emerald-300 text-emerald-950 rounded-xl text-xs"></div>
+          <p class="text-[11px] text-center text-brandMuted pt-1">
+            By submitting, you agree to our <a href="privacy-policy.html" class="underline text-brandGoldDark font-semibold hover:text-brandDark">Privacy Policy &amp; Terms of Use</a>.
+          </p>
         </form>
       </div>
     </div>
   </section>
 
-  <!-- ===================================================================== -->
-  <!-- 09. FOOTER (LIGHT CHAMPAGNE IVORY THEME)                              -->
-  <!-- ===================================================================== -->
+  <!-- 09. FOOTER -->
   <footer class="bg-brandIvory text-brandMuted py-10 px-5 sm:px-10 lg:px-16 text-xs border-t border-lux">
     <div class="max-w-[1260px] mx-auto space-y-4">
       <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-5 border-b border-lux">
@@ -1170,32 +975,29 @@
           </svg>
           <div>
             <span class="block font-serif text-lg font-bold tracking-[0.08em] text-brandDark">KRISALA DEVELOPERS</span>
-            <span class="block text-[9px] font-semibold tracking-[0.22em] text-brandGoldDark uppercase">KRISALA RIVERFRONT WAKAD • POSSESSION 2032</span>
+            <span class="block text-[9px] font-semibold tracking-[0.22em] text-brandGoldDark uppercase">KRISALA GRAND DECO WAKAD • POSSESSION 2032</span>
           </div>
         </div>
-        <div class="text-[11px] font-semibold text-brandDark">
-          Sales Lounge: <a href="tel:+918888825174" class="text-brandGoldDark underline">+91 88888 25174</a>
+        <div class="text-[11px] font-semibold text-brandDark flex flex-wrap items-center gap-4">
+          <span>Sales Lounge: <a href="tel:+918888825174" class="text-brandGoldDark underline">+91 88888 25174</a></span>
+          <a href="privacy-policy.html" class="text-brandGoldDark underline hover:text-brandDark">Privacy Policy &amp; Terms</a>
         </div>
       </div>
 
       <p class="leading-relaxed">
-        <strong>Project Overview &amp; Disclaimer:</strong> Krisala Riverfront Wakad is a 4.5-acre Art Deco riverfront residential development designed by Padma Bhushan Ar. Hafeez Contractor, comprising 3 towers (~160m height), 3 &amp; 4 BHK residences starting at ₹2.10 Cr.* onwards, a ~30,000 sq. ft. sky clubhouse, 2-acre lush green river park, dedicated tower parking with direct lift access (no MLCP), and 24/7 concierge services. Possession timeline: 2032. Visuals shown are artistic impressions for representational purposes only.
+        <strong>Project Overview &amp; Disclaimer:</strong> Krisala Grand Deco Wakad is a 4.5-acre Art Deco residential development designed by Padma Bhushan Ar. Hafeez Contractor, comprising 3 towers (~160m height), 3 &amp; 4 BHK residences starting at ₹2.10 Cr.* onwards, a ~30,000 sq. ft. sky clubhouse, 2-acre lush green park, dedicated tower parking with direct lift access (no MLCP), and 24/7 concierge services. Possession timeline: 2032. Visuals shown are artistic impressions for representational purposes only.
       </p>
-      <p class="text-[11px] text-brandMuted/80">
-        © 2026 Krisala Developers. All Rights Reserved.
+      <p class="text-[11px] text-brandMuted/80 flex flex-wrap items-center justify-between gap-2">
+        <span>© 2026 Krisala Grand Deco Wakad. Authorized Marketing Partner: Bigblock Infraworld Private Limited (RERA Reg. No.: A52100042417).</span>
+        <a href="privacy-policy.html" class="underline hover:text-brandGoldDark">Privacy Policy</a>
       </p>
     </div>
   </footer>
 
-  <!-- Floating Bottom-Center Pill Sticky Dock (Both Mobile & Desktop) -->
+  <!-- Floating Bottom-Center Pill Sticky Dock -->
   <div id="mobileFloatingDock" class="fixed bottom-3 lg:bottom-5 inset-x-3 z-40 flex justify-center pointer-events-none">
     <div class="lodha-mobile-dock dock-hidden pointer-events-auto w-full max-w-[430px] rounded-full px-3 py-2 flex items-center justify-between gap-2.5">
-      
-      <!-- Left: Circular CALL Icon + Label -->
-      <a
-        href="tel:+918888825174"
-        class="flex flex-col items-center justify-center shrink-0 pl-1 group active:scale-95 transition-transform"
-      >
+      <a href="tel:+918888825174" class="flex flex-col items-center justify-center shrink-0 pl-1 group active:scale-95 transition-transform">
         <span class="w-10 h-10 rounded-full bg-white/10 border border-white/15 flex items-center justify-center text-[#E8E2D7] group-hover:bg-white/15 transition-colors">
           <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
             <path d="M6.62 10.79a15.053 15.053 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 011 1V20a1 1 0 01-1 1C10.07 21 3 13.93 3 5a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.46.57 3.58a1 1 0 01-.25 1.01l-2.2 2.2z"/>
@@ -1204,19 +1006,11 @@
         <span class="text-[9px] font-bold uppercase tracking-[0.14em] text-[#E8E2D7] mt-1 leading-none">CALL</span>
       </a>
 
-      <!-- Center: Glowing Champagne-Gold BOOK SITE VISIT Pill -->
-      <button
-        onclick="openEnquiryModal('Book Site Visit', 'Schedule a private site visit & receive floor plans + brochure for Krisala Riverfront Wakad.')"
-        class="lodha-book-pill flex-1 h-12 rounded-full px-4 text-[11px] sm:text-xs font-extrabold uppercase tracking-[0.16em] flex items-center justify-center text-center transition-transform"
-      >
+      <button onclick="openEnquiryModal('Book Site Visit', 'Schedule a private site visit & receive floor plans + brochure for Krisala Grand Deco Wakad.')" class="lodha-book-pill flex-1 h-12 rounded-full px-4 text-[11px] sm:text-xs font-extrabold uppercase tracking-[0.16em] flex items-center justify-center text-center transition-transform">
         BOOK SITE VISIT
       </button>
 
-      <!-- Right: Circular WhatsApp CHAT Icon + Label -->
-      <button
-        onclick="openDirectWhatsApp('Hi Krisala Team, I am interested in Krisala Riverfront Wakad (3 & 4 BHK Art Deco Residences starting ₹2.10 Cr.*). Please share Brochure & Site Visit details.')"
-        class="flex flex-col items-center justify-center shrink-0 pr-1 group active:scale-95 transition-transform"
-      >
+      <button onclick="openDirectWhatsApp('Hi Krisala Team, I am interested in Krisala Grand Deco Wakad (3 & 4 BHK Art Deco Residences starting ₹2.10 Cr.*). Please share Brochure & Site Visit details.')" class="flex flex-col items-center justify-center shrink-0 pr-1 group active:scale-95 transition-transform">
         <span class="w-10 h-10 rounded-full bg-white/10 border border-white/15 flex items-center justify-center text-[#4ADE80] group-hover:bg-white/15 transition-colors">
           <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
             <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
@@ -1224,71 +1018,38 @@
         </span>
         <span class="text-[9px] font-bold uppercase tracking-[0.14em] text-[#E8E2D7] mt-1 leading-none">CHAT</span>
       </button>
-
     </div>
   </div>
 
-  <!-- Desktop Bottom-Right Stacked Scroll-to-Top (↑) & WhatsApp Buttons -->
+  <!-- Desktop Bottom-Right Stacked Scroll-to-Top & WhatsApp Buttons -->
   <div class="hidden lg:flex flex-col items-center gap-3 fixed bottom-5 right-5 z-40">
-    <button
-      onclick="window.scrollTo({ top: 0, behavior: 'smooth' })"
-      aria-label="Scroll to Top"
-      class="w-11 h-11 rounded-full pill-gold text-brandDark flex items-center justify-center shadow-xl transition-transform hover:-translate-y-0.5"
-    >
+    <button onclick="window.scrollTo({ top: 0, behavior: 'smooth' })" aria-label="Scroll to Top" class="w-11 h-11 rounded-full pill-gold text-brandDark flex items-center justify-center shadow-xl transition-transform hover:-translate-y-0.5">
       <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
         <path stroke-linecap="round" stroke-linejoin="round" d="M5 10l7-7m0 0l7 7m-7-7v18" />
       </svg>
     </button>
 
-    <button
-      onclick="openDirectWhatsApp('Hi Krisala Team, I am interested in Krisala Riverfront Wakad (3 & 4 BHK Art Deco Residences starting ₹2.10 Cr.*). Please share Brochure & Cost Sheet.')"
-      aria-label="WhatsApp Us"
-      class="w-12 h-12 rounded-full bg-[#25D366] hover:bg-[#1ebe5d] text-white flex items-center justify-center shadow-xl transition-transform hover:scale-105"
-    >
+    <button onclick="openDirectWhatsApp('Hi Krisala Team, I am interested in Krisala Grand Deco Wakad (3 & 4 BHK Art Deco Residences starting ₹2.10 Cr.*). Please share Brochure & Cost Sheet.')" aria-label="WhatsApp Us" class="w-12 h-12 rounded-full bg-[#25D366] hover:bg-[#1ebe5d] text-white flex items-center justify-center shadow-xl transition-transform hover:scale-105">
       <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24">
         <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
       </svg>
     </button>
   </div>
 
-  <!-- ===================================================================== -->
-  <!-- ENQUIRY & BROCHURE MODAL                                              -->
-  <!-- ===================================================================== -->
+  <!-- ENQUIRY & BROCHURE MODAL -->
   <div id="enquiryModal" class="fixed inset-0 z-50 hidden items-center justify-center p-3 sm:p-4 bg-black/75 backdrop-blur-sm">
     <div class="relative w-full max-w-md bg-white border-t-4 border-brandGold rounded-2xl p-6 sm:p-7 text-brandDark shadow-2xl">
-      <button
-        onclick="closeEnquiryModal()"
-        aria-label="Close Modal"
-        class="absolute top-4 right-4 w-8 h-8 rounded-full bg-brandIvory border border-lux text-brandDark flex items-center justify-center font-bold text-xs"
-      >
+      <button onclick="closeEnquiryModal()" aria-label="Close Modal" class="absolute top-4 right-4 w-8 h-8 rounded-full bg-brandIvory border border-lux text-brandDark flex items-center justify-center font-bold text-xs">
         ✕
       </button>
 
-      <span class="text-[10px] font-bold tracking-[0.2em] uppercase text-brandGoldDark">Krisala Riverfront Wakad</span>
-      <h3 id="modalTitle" class="font-serif text-2xl sm:text-3xl font-bold text-brandDark mt-1 pr-6">
-        Enquire Now
-      </h3>
-      <p id="modalDesc" class="text-xs text-brandMuted mt-1">
-        Enter your contact details to receive instant details on WhatsApp.
-      </p>
+      <span class="text-[10px] font-bold tracking-[0.2em] uppercase text-brandGoldDark">Krisala Grand Deco Wakad</span>
+      <h3 id="modalTitle" class="font-serif text-2xl sm:text-3xl font-bold text-brandDark mt-1 pr-6">Enquire Now</h3>
+      <p id="modalDesc" class="text-xs text-brandMuted mt-1">Enter your contact details to receive instant details on WhatsApp.</p>
 
       <form id="modalEnquiryForm" class="mt-4 space-y-3">
-        <input
-          type="text"
-          name="mName"
-          required
-          placeholder="Your Name *"
-          class="w-full px-4 py-3 bg-brandIvory border border-lux rounded-xl text-sm focus:outline-none focus:border-brandGold"
-        />
-        <input
-          type="tel"
-          name="mPhone"
-          required
-          pattern="[0-9]{10}"
-          maxlength="10"
-          placeholder="Mobile / WhatsApp Number (+91) *"
-          class="w-full px-4 py-3 bg-brandIvory border border-lux rounded-xl text-sm focus:outline-none focus:border-brandGold"
-        />
+        <input type="text" name="mName" required placeholder="Your Name *" class="w-full px-4 py-3 bg-brandIvory border border-lux rounded-xl text-sm focus:outline-none focus:border-brandGold" />
+        <input type="tel" name="mPhone" required pattern="[0-9]{10}" maxlength="10" placeholder="Mobile / WhatsApp Number (+91) *" class="w-full px-4 py-3 bg-brandIvory border border-lux rounded-xl text-sm focus:outline-none focus:border-brandGold" />
         <div class="grid grid-cols-2 gap-2.5">
           <select name="mConfig" id="modalConfigDropdown" class="w-full px-3.5 py-3 bg-brandIvory border border-lux rounded-xl text-xs font-semibold focus:outline-none focus:border-brandGold">
             <option value="3 Bed Spacious (1,200–1,350 sq. ft. @ ₹2.10 Cr.*)">3 Bed (₹2.10 Cr.*)</option>
@@ -1301,20 +1062,16 @@
         </div>
 
         <button type="submit" class="w-full pill-gold py-3.5 rounded-full text-xs font-bold tracking-[0.15em] uppercase shadow-md">
-          Send on WhatsApp →
+          Submit Enquiry →
         </button>
-
-        <div id="modalSuccessMsg" class="hidden p-3 bg-emerald-50 border border-emerald-300 text-emerald-950 rounded-xl text-xs">
-          <strong>✓ Request Sent!</strong> Opening WhatsApp...
-          <a id="modalWaRetry" href="#" target="_blank" rel="noopener noreferrer" class="underline font-bold ml-1">Open Again</a>
-        </div>
+        <p class="text-[11px] text-center text-brandMuted">
+          By submitting, you agree to our <a href="privacy-policy.html" class="underline text-brandGoldDark font-semibold hover:text-brandDark">Privacy Policy</a>.
+        </p>
       </form>
     </div>
   </div>
 
-  <!-- ===================================================================== -->
-  <!-- JAVASCRIPT: SLIDER, SCROLL-SPY, BI-DIRECTIONAL ANIMATIONS & WHATSAPP  -->
-  <!-- ===================================================================== -->
+  <!-- JAVASCRIPT -->
   <script>
     const SALES_WHATSAPP_NUMBER = "918888825174";
     let activeRequestLabel = "Enquire Now";
@@ -1325,9 +1082,7 @@
     function setHeroSlide(idx) {
       currentSlideIdx = (idx + TOTAL_HERO_SLIDES) % TOTAL_HERO_SLIDES;
       const track = document.getElementById('heroSlideTrack');
-      if (track) {
-        track.style.transform = `translateX(-${currentSlideIdx * 100}%)`;
-      }
+      if (track) track.style.transform = `translateX(-${currentSlideIdx * 100}%)`;
       document.querySelectorAll('.hero-dot').forEach((dot, i) => {
         const dotIdx = i % TOTAL_HERO_SLIDES;
         if (dotIdx === currentSlideIdx) {
@@ -1340,13 +1095,8 @@
       });
     }
 
-    function nextHeroSlide() {
-      setHeroSlide(currentSlideIdx + 1);
-    }
-
-    function prevHeroSlide() {
-      setHeroSlide(currentSlideIdx - 1);
-    }
+    function nextHeroSlide() { setHeroSlide(currentSlideIdx + 1); }
+    function prevHeroSlide() { setHeroSlide(currentSlideIdx - 1); }
 
     function openDirectWhatsApp(msg) {
       const url = `https://wa.me/${SALES_WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`;
@@ -1360,7 +1110,6 @@
       activeRequestLabel = title;
       document.getElementById('modalTitle').textContent = title;
       document.getElementById('modalDesc').textContent = desc;
-      document.getElementById('modalSuccessMsg').classList.add('hidden');
       if (preselectConfig) {
         const dropdown = document.getElementById('modalConfigDropdown');
         if (dropdown) dropdown.value = preselectConfig;
@@ -1377,44 +1126,31 @@
     }
 
     function initApp() {
-      // Immediate multi-extension local image loader (runs before src triggers any 404 race)
       document.querySelectorAll('img[data-local]').forEach((img) => {
         const base = img.getAttribute('data-local');
         const altBase = img.getAttribute('data-alt-local');
         const fallback = img.getAttribute('data-fallback');
         const candidates = [
-          `${base}.png`,
-          `${base}.jpg`,
-          `${base}.jpeg`,
-          `${base}.webp`,
-          `${base}.jpg.png`,
-          `images/${base}.png`,
-          `images/${base}.jpg`,
+          `${base}.png`, `${base}.jpg`, `${base}.jpeg`, `${base}.webp`, `${base}.jpg.png`,
+          `images/${base}.png`, `images/${base}.jpg`,
           ...(altBase ? [`${altBase}.png`, `${altBase}.jpg`, `images/${altBase}.png`, `images/${altBase}.jpg`] : []),
           ...(fallback ? [fallback] : [])
         ];
         let step = 0;
         img.onerror = function() {
           step++;
-          if (step < candidates.length) {
-            img.src = candidates[step];
-          } else {
-            img.onerror = null;
-          }
+          if (step < candidates.length) img.src = candidates[step];
+          else img.onerror = null;
         };
         img.src = candidates[0];
       });
 
-      // Auto-advance hero slides
       setInterval(nextHeroSlide, 6500);
 
-      // Touch swipe support for Hero Slider on Mobile
       const sliderViewport = document.getElementById('heroSliderViewport');
       if (sliderViewport) {
         let touchStartX = 0;
-        sliderViewport.addEventListener('touchstart', (e) => {
-          touchStartX = e.changedTouches[0].screenX;
-        }, { passive: true });
+        sliderViewport.addEventListener('touchstart', (e) => { touchStartX = e.changedTouches[0].screenX; }, { passive: true });
         sliderViewport.addEventListener('touchend', (e) => {
           const touchEndX = e.changedTouches[0].screenX;
           if (touchEndX - touchStartX > 40) prevHeroSlide();
@@ -1422,30 +1158,18 @@
         }, { passive: true });
       }
 
-      // Header scroll transition + Floating bottom dock entrance
       const header = document.getElementById('mainHeader');
       const mobileDockCard = document.querySelector('.lodha-mobile-dock');
       const desktopVerticalTabs = document.getElementById('desktopVerticalTabs');
       function updateHeaderStyle() {
-        if (header) {
-          if (window.scrollY > 40) {
-            header.classList.add('header-scrolled');
-          } else {
-            header.classList.remove('header-scrolled');
-          }
-        }
+        if (header) header.classList.toggle('header-scrolled', window.scrollY > 40);
         const showFloatingDock = window.scrollY > 140;
-        if (mobileDockCard) {
-          mobileDockCard.classList.toggle('dock-hidden', !showFloatingDock);
-        }
-        if (desktopVerticalTabs) {
-          desktopVerticalTabs.classList.toggle('tabs-hidden', showFloatingDock);
-        }
+        if (mobileDockCard) mobileDockCard.classList.toggle('dock-hidden', !showFloatingDock);
+        if (desktopVerticalTabs) desktopVerticalTabs.classList.toggle('tabs-hidden', showFloatingDock);
       }
       window.addEventListener('scroll', updateHeaderStyle, { passive: true });
       updateHeaderStyle();
 
-      // Mobile Right-Side Slide-Over Drawer
       const menuBtn = document.getElementById('mobileMenuBtn');
       const drawer = document.getElementById('mobileDrawer');
       const backdrop = document.getElementById('mobileDrawerBackdrop');
@@ -1456,7 +1180,6 @@
         drawer.classList.remove('translate-x-full');
         backdrop.classList.remove('opacity-0', 'pointer-events-none');
       };
-
       window.closeMobileDrawer = function() {
         if (!drawer || !backdrop) return;
         drawer.classList.add('translate-x-full');
@@ -1466,34 +1189,22 @@
       if (menuBtn && drawer) {
         menuBtn.addEventListener('click', (e) => {
           e.stopPropagation();
-          if (drawer.classList.contains('translate-x-full')) {
-            window.openMobileDrawer();
-          } else {
-            window.closeMobileDrawer();
-          }
+          if (drawer.classList.contains('translate-x-full')) window.openMobileDrawer();
+          else window.closeMobileDrawer();
         });
         if (closeBtn) closeBtn.addEventListener('click', window.closeMobileDrawer);
         if (backdrop) backdrop.addEventListener('click', window.closeMobileDrawer);
-
         document.querySelectorAll('.drawer-nav-link').forEach((link) => {
           link.addEventListener('click', window.closeMobileDrawer);
         });
-
         document.addEventListener('click', (e) => {
           const isOpen = !drawer.classList.contains('translate-x-full');
-          if (isOpen && !drawer.contains(e.target) && !menuBtn.contains(e.target)) {
-            window.closeMobileDrawer();
-          }
+          if (isOpen && !drawer.contains(e.target) && !menuBtn.contains(e.target)) window.closeMobileDrawer();
         });
       }
 
-      // Close modal on outside click or Escape
       const modal = document.getElementById('enquiryModal');
-      if (modal) {
-        modal.addEventListener('click', (e) => {
-          if (e.target === modal) closeEnquiryModal();
-        });
-      }
+      if (modal) modal.addEventListener('click', (e) => { if (e.target === modal) closeEnquiryModal(); });
       document.addEventListener('keydown', (e) => {
         if (e.key === 'Escape') {
           if (window.closeMobileDrawer) window.closeMobileDrawer();
@@ -1501,64 +1212,45 @@
         }
       });
 
-      // Inline Site Visit Form Submission
+      // Redirect Inline Form to thank-you.html
       const inlineForm = document.getElementById('inlineEnquiryForm');
       if (inlineForm) {
         inlineForm.addEventListener('submit', function(e) {
           e.preventDefault();
           const fd = new FormData(this);
-          const name = fd.get('cName');
-          const msg = [
-            `*SITE VISIT / ENQUIRY — KRISALA RIVERFRONT WAKAD*`,
-            `• Name: ${name}`,
-            `• Mobile: +91 ${fd.get('cPhone')}`,
-            `• Configuration: ${fd.get('cConfig')}`,
-            `• Tower View: ${fd.get('cView')}`,
-            `• Possession: 2032`
-          ].join('\n');
-          const url = openDirectWhatsApp(msg);
-          const receipt = document.getElementById('inlineSuccessReceipt');
-          if (receipt) {
-            receipt.innerHTML = `<strong>✓ Thank you, ${name}!</strong> Opening WhatsApp... <a href="${url}" target="_blank" rel="noopener noreferrer" class="underline font-bold">Open Again</a>`;
-            receipt.classList.remove('hidden');
-          }
-          this.reset();
+          const params = new URLSearchParams({
+            name: fd.get('cName'),
+            phone: fd.get('cPhone'),
+            config: fd.get('cConfig'),
+            view: fd.get('cView'),
+            req: 'Site Visit & Brochure'
+          });
+          window.location.href = `thank-you.html?${params.toString()}`;
         });
       }
 
-      // Modal Enquiry Form Submission
+      // Redirect Modal Form to thank-you.html
       const modalForm = document.getElementById('modalEnquiryForm');
       if (modalForm) {
         modalForm.addEventListener('submit', function(e) {
           e.preventDefault();
           const fd = new FormData(this);
-          const msg = [
-            `*NEW ENQUIRY — KRISALA RIVERFRONT WAKAD*`,
-            `• Request: ${activeRequestLabel}`,
-            `• Name: ${fd.get('mName')}`,
-            `• Mobile: +91 ${fd.get('mPhone')}`,
-            `• Configuration: ${fd.get('mConfig')}`,
-            `• Tower View: ${fd.get('mView')}`,
-            `• Possession: 2032`
-          ].join('\n');
-          const url = openDirectWhatsApp(msg);
-          const retry = document.getElementById('modalWaRetry');
-          const success = document.getElementById('modalSuccessMsg');
-          if (retry) retry.href = url;
-          if (success) success.classList.remove('hidden');
+          const params = new URLSearchParams({
+            name: fd.get('mName'),
+            phone: fd.get('mPhone'),
+            config: fd.get('mConfig'),
+            view: fd.get('mView'),
+            req: activeRequestLabel
+          });
+          window.location.href = `thank-you.html?${params.toString()}`;
         });
       }
 
-      // Bi-directional Scroll Reveal Animations
       const animatedEls = document.querySelectorAll('.reveal-up, .reveal-from-left, .reveal-from-right');
       if ('IntersectionObserver' in window) {
         const obs = new IntersectionObserver((entries) => {
           entries.forEach((entry) => {
-            if (entry.isIntersecting) {
-              entry.target.classList.add('is-visible');
-            } else {
-              entry.target.classList.remove('is-visible');
-            }
+            entry.target.classList.toggle('is-visible', entry.isIntersecting);
           });
         }, { threshold: 0.1, rootMargin: '0px 0px -25px 0px' });
         animatedEls.forEach((el) => obs.observe(el));
@@ -1566,7 +1258,6 @@
         animatedEls.forEach((el) => el.classList.add('is-visible'));
       }
 
-      // Scroll-Spy Active Highlight
       const navLinks = document.querySelectorAll('.nav-item');
       const drawerLinks = document.querySelectorAll('.drawer-nav-link');
       const sectionIds = ['overview', 'amenities', 'floorplan', 'pricing', 'gallery', 'location', 'developer', 'contact'];
@@ -1576,19 +1267,11 @@
         const offset = 160;
         let current = '';
         for (const sec of sections) {
-          if (sec.getBoundingClientRect().top <= offset) {
-            current = sec.id;
-          }
+          if (sec.getBoundingClientRect().top <= offset) current = sec.id;
         }
-        if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 24) {
-          current = 'contact';
-        }
+        if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 24) current = 'contact';
         navLinks.forEach((link) => {
-          if (link.getAttribute('data-sec') === current) {
-            link.classList.add('active-nav');
-          } else {
-            link.classList.remove('active-nav');
-          }
+          link.classList.toggle('active-nav', link.getAttribute('data-sec') === current);
         });
         drawerLinks.forEach((link) => {
           if (link.getAttribute('data-sec') === current) {
@@ -1598,16 +1281,12 @@
           }
         });
       }
-
       window.addEventListener('scroll', onScrollSpy, { passive: true });
       onScrollSpy();
     }
 
-    if (document.readyState === 'loading') {
-      document.addEventListener('DOMContentLoaded', initApp);
-    } else {
-      initApp();
-    }
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initApp);
+    else initApp();
   </script>
 </body>
 </html>
