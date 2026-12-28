@@ -77,13 +77,33 @@
       }
     }
 
-    @keyframes fadeSlideUpCard {
-      0% { opacity: 0; transform: translateY(14px); }
+    @keyframes heroFadeSlideUp {
+      0% { opacity: 0; transform: translateY(22px); }
       100% { opacity: 1; transform: translateY(0); }
     }
-    .hero-card-animate-1 { animation: fadeSlideUpCard 0.55s cubic-bezier(0.22, 1, 0.36, 1) 0.1s both; }
-    .hero-card-animate-2 { animation: fadeSlideUpCard 0.55s cubic-bezier(0.22, 1, 0.36, 1) 0.22s both; }
-    .hero-card-animate-3 { animation: fadeSlideUpCard 0.55s cubic-bezier(0.22, 1, 0.36, 1) 0.34s both; }
+    .hero-enter-title { animation: heroFadeSlideUp 0.65s cubic-bezier(0.22, 1, 0.36, 1) 0.05s both; }
+    .hero-enter-sub   { animation: heroFadeSlideUp 0.65s cubic-bezier(0.22, 1, 0.36, 1) 0.14s both; }
+    .hero-card-animate-1 { animation: heroFadeSlideUp 0.65s cubic-bezier(0.22, 1, 0.36, 1) 0.24s both; }
+    .hero-card-animate-2 { animation: heroFadeSlideUp 0.65s cubic-bezier(0.22, 1, 0.36, 1) 0.34s both; }
+    .hero-card-animate-3 { animation: heroFadeSlideUp 0.65s cubic-bezier(0.22, 1, 0.36, 1) 0.44s both; }
+
+    #heroSlideTrack {
+      transition: transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+      will-change: transform;
+    }
+
+    .hero-slide img {
+      transform: scale(1.06);
+      transition: transform 5.8s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .hero-slide.is-active img {
+      transform: scale(1);
+    }
+
+    .hero-dot {
+      transition: background-color 0.35s ease, transform 0.35s ease;
+    }
+
 
     .border-lux {
       border-color: rgba(197, 160, 89, 0.28);
@@ -298,24 +318,45 @@
   <!-- 02. HERO SLIDER -->
   <section id="hero" class="relative pt-16 lg:pt-0">
     <div id="heroSliderViewport" class="relative w-full h-[46vh] sm:h-[54vh] lg:h-screen overflow-hidden bg-brandDark">
-      <div id="heroSlideTrack" class="flex w-full h-full transition-transform duration-700 ease-out">
-        <div class="w-full h-full shrink-0 relative overflow-hidden">
+      <div id="heroSlideTrack" class="flex w-full h-full">
+        <!-- Slide 1 -->
+        <div class="hero-slide is-active w-full h-full shrink-0 relative overflow-hidden">
           <img
             data-local="hero-towers"
             data-fallback="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=1920&q=85"
-            alt="Krisala Grand Deco Wakad — Golden Sunset Art Deco 3-Tower Grand Deco Landmark"
-            class="w-full h-full object-cover hero-bg-zoom lg:blur-[0.6px]"
+            alt="Krisala Grand Deco Wakad — Golden Sunset Art Deco 3-Tower Landmark"
+            class="w-full h-full object-cover lg:blur-[0.6px]"
           />
         </div>
-        <div class="w-full h-full shrink-0 relative overflow-hidden">
+        <!-- Slide 2 -->
+        <div class="hero-slide w-full h-full shrink-0 relative overflow-hidden">
           <img
             data-local="hero-skypool"
             data-fallback="https://images.unsplash.com/photo-1572331165267-854da2b10ccc?auto=format&fit=crop&w=1920&q=85"
             alt="Krisala Grand Deco Wakad — Rooftop Infinity Sky Pool & Sunset Lounge"
-            class="w-full h-full object-cover hero-bg-zoom lg:blur-[0.6px]"
+            class="w-full h-full object-cover lg:blur-[0.6px]"
+          />
+        </div>
+        <!-- Slide 3 -->
+        <div class="hero-slide w-full h-full shrink-0 relative overflow-hidden">
+          <img
+            data-local="river-promenade"
+            data-fallback="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1920&q=85"
+            alt="Krisala Grand Deco Wakad — 2-Acre Lush Green Park & Promenade"
+            class="w-full h-full object-cover lg:blur-[0.6px]"
+          />
+        </div>
+        <!-- Slide 4 -->
+        <div class="hero-slide w-full h-full shrink-0 relative overflow-hidden">
+          <img
+            data-local="private-deck"
+            data-fallback="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1920&q=85"
+            alt="Krisala Grand Deco Wakad — Private Sunset Decks & Luxury Interiors"
+            class="w-full h-full object-cover lg:blur-[0.6px]"
           />
         </div>
       </div>
+
 
       <div class="hero-soft-veil absolute inset-0 pointer-events-none"></div>
       <div class="hidden lg:block absolute inset-0 bg-gradient-to-r from-black/60 via-black/25 to-transparent pointer-events-none"></div>
@@ -334,12 +375,18 @@
       <div class="lg:hidden absolute bottom-4 inset-x-0 flex items-center justify-center gap-2 z-20">
         <button onclick="setHeroSlide(0)" aria-label="Slide 1" class="hero-dot w-2.5 h-2.5 rounded-full bg-white transition-all"></button>
         <button onclick="setHeroSlide(1)" aria-label="Slide 2" class="hero-dot w-2.5 h-2.5 rounded-full bg-transparent border border-white transition-all"></button>
+        <button onclick="setHeroSlide(2)" aria-label="Slide 3" class="hero-dot w-2.5 h-2.5 rounded-full bg-transparent border border-white transition-all"></button>
+        <button onclick="setHeroSlide(3)" aria-label="Slide 4" class="hero-dot w-2.5 h-2.5 rounded-full bg-transparent border border-white transition-all"></button>
       </div>
+
 
       <div class="hidden lg:flex flex-col items-center gap-2.5 absolute right-6 bottom-12 z-20">
         <button onclick="setHeroSlide(0)" aria-label="Slide 1" class="hero-dot w-2.5 h-2.5 rounded-full bg-white transition-all"></button>
         <button onclick="setHeroSlide(1)" aria-label="Slide 2" class="hero-dot w-2.5 h-2.5 rounded-full bg-transparent border border-white transition-all"></button>
+        <button onclick="setHeroSlide(2)" aria-label="Slide 3" class="hero-dot w-2.5 h-2.5 rounded-full bg-transparent border border-white transition-all"></button>
+        <button onclick="setHeroSlide(3)" aria-label="Slide 4" class="hero-dot w-2.5 h-2.5 rounded-full bg-transparent border border-white transition-all"></button>
       </div>
+
 
       <!-- Desktop Hero Overlay -->
       <div class="hidden lg:flex absolute inset-0 items-center z-10 pointer-events-none">
@@ -412,12 +459,13 @@
 
     <!-- Mobile Stacked Hero Content -->
     <div class="lg:hidden px-5 pt-6 pb-4 bg-brandIvory">
-      <h1 class="font-serif text-[32px] sm:text-4xl font-semibold text-brandDark leading-[1.12]">
+      <h1 class="hero-enter-title font-serif text-[32px] sm:text-4xl font-semibold text-brandDark leading-[1.12]">
         Krisala Grand Deco Wakad
       </h1>
-      <p class="mt-1.5 text-[13.5px] text-brandMuted">
+      <p class="hero-enter-sub mt-1.5 text-[13.5px] text-brandMuted">
         By Krisala Developers • Luxury 3 &amp; 4 BHK Art Deco residences
       </p>
+
 
       <div class="mt-5 space-y-3">
         <div class="hero-card-animate-1 bg-white rounded-2xl px-4 py-3.5 border border-lux shadow-xs flex items-center gap-3.5">
@@ -480,9 +528,16 @@
     <div class="max-w-[1260px] mx-auto grid lg:grid-cols-12 gap-10 lg:gap-14 items-center">
       <div class="hidden lg:grid lg:col-span-5 grid-cols-2 gap-4 reveal-from-left">
         <div class="relative rounded-t-[44px] rounded-b-2xl overflow-hidden h-[460px] shadow-lg border border-lux group">
-          <img data-local="artdeco-crown" data-alt-local="hero-towers" data-fallback="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=900&q=85" alt="Krisala Grand Deco Wakad — Golden Art Deco 3-Tower Landmark" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
+          <img
+            src="concierge-lobby.jpg.png"
+            data-local="concierge-lobby"
+            data-fallback="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=85"
+            alt="White-Glove Concierge & Art Deco Lobby"
+            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+          />
           <div class="absolute inset-0 bg-gradient-to-t from-black/45 via-transparent to-transparent"></div>
         </div>
+
         <div class="relative rounded-t-[44px] rounded-b-2xl overflow-hidden h-[460px] shadow-lg border border-lux group mt-6">
           <img data-local="river-promenade" data-fallback="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=900&q=85" alt="Krisala Grand Deco Wakad — Sunset Promenade & 2-Acre Park" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
           <div class="absolute inset-0 bg-gradient-to-t from-black/45 via-transparent to-transparent"></div>
@@ -507,11 +562,18 @@
             </div>
 
             <div class="relative rounded-2xl overflow-hidden h-40 sm:h-48 shadow-md border border-lux group">
-              <img data-local="artdeco-crown" data-alt-local="hero-towers" data-fallback="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=800&q=85" alt="3 Art Deco Towers Joined at the Top" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
+              <img
+                src="concierge-lobby.jpg.png"
+                data-local="concierge-lobby"
+                data-fallback="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1000&q=85"
+                alt="White-Glove Concierge & Art Deco Lobby"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+              />
               <div class="absolute inset-0 bg-gradient-to-t from-black/65 via-black/10 to-transparent flex items-end p-3.5">
                 <span class="text-[10px] font-bold uppercase tracking-[0.16em] text-white">ART DECO FACADE</span>
               </div>
             </div>
+
           </div>
         </div>
       </div>
@@ -954,7 +1016,7 @@
             </select>
           </div>
           <button type="submit" class="w-full pill-gold py-4 rounded-full text-xs font-bold uppercase tracking-[0.16em] shadow-md">
-            Book Site Visit &amp; Get Brochure →
+            Submit &amp; Get Brochure →
           </button>
           <p class="text-[11px] text-center text-brandMuted pt-1">
             By submitting, you agree to our <a href="privacy-policy.html" class="underline text-brandGoldDark font-semibold hover:text-brandDark">Privacy Policy &amp; Terms of Use</a>.
@@ -1076,13 +1138,20 @@
     const SALES_WHATSAPP_NUMBER = "918888825174";
     let activeRequestLabel = "Enquire Now";
 
-    const TOTAL_HERO_SLIDES = 2;
+    const TOTAL_HERO_SLIDES = 4;
+
     let currentSlideIdx = 0;
+    let heroAutoTimer = null;
 
     function setHeroSlide(idx) {
       currentSlideIdx = (idx + TOTAL_HERO_SLIDES) % TOTAL_HERO_SLIDES;
       const track = document.getElementById('heroSlideTrack');
       if (track) track.style.transform = `translateX(-${currentSlideIdx * 100}%)`;
+
+      document.querySelectorAll('.hero-slide').forEach((slide, i) => {
+        slide.classList.toggle('is-active', i === currentSlideIdx);
+      });
+
       document.querySelectorAll('.hero-dot').forEach((dot, i) => {
         const dotIdx = i % TOTAL_HERO_SLIDES;
         if (dotIdx === currentSlideIdx) {
@@ -1093,10 +1162,20 @@
           dot.classList.add('bg-transparent', 'border', 'border-white');
         }
       });
+
+      restartHeroAutoSlide();
     }
 
     function nextHeroSlide() { setHeroSlide(currentSlideIdx + 1); }
     function prevHeroSlide() { setHeroSlide(currentSlideIdx - 1); }
+
+    function restartHeroAutoSlide() {
+      if (heroAutoTimer) clearInterval(heroAutoTimer);
+      heroAutoTimer = setInterval(() => {
+        setHeroSlide(currentSlideIdx + 1);
+      }, 5500);
+    }
+
 
     function openDirectWhatsApp(msg) {
       const url = `https://wa.me/${SALES_WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`;
@@ -1145,7 +1224,8 @@
         img.src = candidates[0];
       });
 
-      setInterval(nextHeroSlide, 6500);
+      restartHeroAutoSlide();
+
 
       const sliderViewport = document.getElementById('heroSliderViewport');
       if (sliderViewport) {
