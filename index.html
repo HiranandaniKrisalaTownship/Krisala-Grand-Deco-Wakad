@@ -1714,22 +1714,22 @@
 
       restartHeroAutoSlide();
       renderReraQRCodes();
-
-      // Auto-open Enquiry Popup 6 seconds after opening the website (once per session)
+      
+      // Auto-open Enquiry Popup 6 seconds after every page load / refresh
       setTimeout(() => {
         const enquiryModal = document.getElementById('enquiryModal');
         const reraModal = document.getElementById('reraModal');
         const alreadyOpen =
           (enquiryModal && enquiryModal.classList.contains('flex')) ||
           (reraModal && reraModal.classList.contains('flex'));
-        if (!alreadyOpen && !sessionStorage.getItem('gdAutoPopupShown')) {
-          sessionStorage.setItem('gdAutoPopupShown', '1');
+        if (!alreadyOpen) {
           openEnquiryModal(
             'Get Brochure & Exclusive Pricing',
             'Register for priority access, floor plans & exclusive launch offers at Krisala Grand Deco Wakad.'
           );
         }
       }, 6000);
+
 
       // Touch swipe support for Hero Slider
       const sliderViewport = document.getElementById('heroSliderViewport');
