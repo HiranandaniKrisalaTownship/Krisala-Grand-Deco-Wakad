@@ -1806,12 +1806,12 @@
           access_key: WEB3FORMS_ACCESS_KEY,
           subject: `New Lead — Krisala Grand Deco Wakad (${lead.req})`,
           from_name: 'Krisala Grand Deco Website',
-          Project: 'Krisala Grand Deco Wakad (MahaRERA: PR1260002603058)',
-          Request_Type: lead.req,
-          Name: lead.name,
-          Phone: `+91 ${lead.phone}`,
-          Configuration: lead.config,
-          Preferred_View: lead.view
+          name: lead.name,
+          phone: `+91${lead.phone}`,
+          project: 'Krisala Grand Deco Wakad (MahaRERA: PR1260002603058)',
+          request_type: lead.req,
+          configuration: lead.config,
+          preferred_view: lead.view
         })
       }).catch((err) => {
         console.error('Web3Forms submission error:', err);
