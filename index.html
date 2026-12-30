@@ -1786,6 +1786,7 @@
     }
 
     // Submit lead data to Web3Forms, then redirect to thank-you.html
+    // Submit lead data to Web3Forms AND Leadrat CRM (via Hostinger PHP), then redirect to thank-you.html
     async function submitLeadToWeb3Forms(lead, submitBtn) {
       const originalText = submitBtn ? submitBtn.textContent : '';
       if (submitBtn) {
@@ -1793,27 +1794,51 @@
         submitBtn.textContent = 'Submitting...';
       }
 
-      try {
-        await fetch('https://api.web3forms.com/submit', {
-          method: 'POST',
-          headers: {
-            'Content-Type': 'application/json',
-            'Accept': 'application/json'
-          },
-          body: JSON.stringify({
-            access_key: WEB3FORMS_ACCESS_KEY,
-            subject: `New Lead — Krisala Grand Deco Wakad (${lead.req})`,
-            from_name: 'Krisala Grand Deco Website',
-            Project: 'Krisala Grand Deco Wakad (MahaRERA: PR1260002603058)',
-            Request_Type: lead.req,
-            Name: lead.name,
-            Phone: `+91 ${lead.phone}`,
-            Configuration: lead.config,
-            Preferred_View: lead.view
-          })
-        });
-      } catch (err) {
+      const urlParams = new URLSearchParams(window.location.search);
+
+      const web3Promise = fetch('https://api.web3forms.com/submit', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          'Accept': 'application/json'
+        },
+        body: JSON.stringify({
+          access_key: WEB3FORMS_ACCESS_KEY,
+          subject: `New Lead — Krisala Grand Deco Wakad (${lead.req})`,
+          from_name: 'Krisala Grand Deco Website',
+          Project: 'Krisala Grand Deco Wakad (MahaRERA: PR1260002603058)',
+          Request_Type: lead.req,
+          Name: lead.name,
+          Phone: `+91 ${lead.phone}`,
+          Configuration: lead.config,
+          Preferred_View: lead.view
+        })
+      }).catch((err) => {
         console.error('Web3Forms submission error:', err);
+      });
+
+      const leadratPromise = fetch('leadrat.php', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json'
+        },
+        body: JSON.stringify({
+          name: lead.name,
+          phone: lead.phone,
+          config: lead.config,
+          view: lead.view,
+          req: lead.req,
+          sourceUrl: window.location.href,
+          utmSource: urlParams.get('utm_source') || '',
+          utmMedium: urlParams.get('utm_medium') || '',
+          utmCampaign: urlParams.get('utm_campaign') || ''
+        })
+      }).catch((err) => {
+        console.error('Leadrat CRM submission error:', err);
+      });
+
+      try {
+        await Promise.allSettled([web3Promise, leadratPromise]);
       } finally {
         if (submitBtn) {
           submitBtn.disabled = false;
